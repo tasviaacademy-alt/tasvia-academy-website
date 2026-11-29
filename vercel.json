@@ -37,6 +37,21 @@
   ],
   "redirects": [
     {
+      "source": "/jnvst-admit-card",
+      "destination": "/blog/jnvst-class-6-answer-key-2027-sets-a-b-c-d/",
+      "permanent": true
+    },
+    {
+      "source": "/jnvst-admit-card/",
+      "destination": "/blog/jnvst-class-6-answer-key-2027-sets-a-b-c-d/",
+      "permanent": true
+    },
+    {
+      "source": "/jnvst-admit-card/:path*",
+      "destination": "/blog/jnvst-class-6-answer-key-2027-sets-a-b-c-d/",
+      "permanent": true
+    },
+    {
       "source": "/TASVIA_ACADEMY_FINAL_BOLD",
       "destination": "/",
       "permanent": true
