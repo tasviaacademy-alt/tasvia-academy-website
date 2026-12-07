@@ -83,6 +83,72 @@ next();document.getElementById('newChallenge').addEventListener('click',next);
 })();
 </script>
 
+
+<section class="chess-lab" aria-label="Explore all chess pieces">
+<h2>Explore all six chess pieces</h2>
+<p>Choose a piece, then tap any square on the board to see how it can move from that position. This beginner demo shows movement patterns on an otherwise empty board; real games also consider other pieces, captures and special rules.</p>
+<div class="lab-card">
+<label for="piecePicker"><strong>Choose a chess piece:</strong></label>
+<select id="piecePicker" style="margin:8px;padding:10px;border:1px solid #D9E0EA;border-radius:9px;color:#0A2147;font-weight:700">
+<option value="king">King ♔</option><option value="queen">Queen ♕</option><option value="rook">Rook ♖</option><option value="bishop">Bishop ♗</option><option value="knight">Knight ♘</option><option value="pawn">Pawn ♙</option>
+</select>
+<div class="board" id="pieceBoard" role="group" aria-label="Interactive chess movement board"></div>
+<p class="lab-feedback" id="pieceFeedback" aria-live="polite">Selected: King on d4. Tap another square to move the piece.</p>
+<div class="lab-actions"><button class="lab-btn alt" id="resetPieceBoard" type="button">Reset position</button></div>
+</div>
+<div class="lab-card" style="margin-top:16px">
+<h3>My chess learning checklist</h3>
+<p>Tick each skill as your child learns it. Progress is saved on this device.</p>
+<div id="chessChecklist" style="display:grid;gap:10px">
+<label><input type="checkbox" data-skill="board"> I can identify all 64 squares.</label>
+<label><input type="checkbox" data-skill="pieces"> I can name all six chess pieces.</label>
+<label><input type="checkbox" data-skill="moves"> I can explain how each piece moves.</label>
+<label><input type="checkbox" data-skill="check"> I understand check and checkmate.</label>
+<label><input type="checkbox" data-skill="game"> I have played a complete beginner game.</label>
+</div>
+<p class="lab-feedback" id="chessProgress" aria-live="polite">0 of 5 skills completed.</p>
+</div>
+</section>
+<style>
+#pieceBoard .sq{cursor:pointer}#pieceBoard .sq.selected{outline:3px solid #EFB52B;outline-offset:-3px}#pieceBoard .sq.move-target:after{content:"";width:28%;height:28%;border-radius:50%;background:#0A2147;opacity:.72}#chessChecklist label{display:flex;align-items:center;gap:10px;color:#43556F;font-weight:600}#chessChecklist input{width:18px;height:18px;accent-color:#0A2147}
+</style>
+<script>
+(function(){
+const board=document.getElementById('pieceBoard');if(!board)return;
+const symbols={king:'♔',queen:'♕',rook:'♖',bishop:'♗',knight:'♘',pawn:'♙'};
+const files='abcdefgh';let pos={r:4,c:3},piece='king';
+function legal(r,c,type){
+ const out=[];
+ for(let y=0;y<8;y++)for(let x=0;x<8;x++){if(y===r&&x===c)continue;let dy=Math.abs(y-r),dx=Math.abs(x-c),ok=false;
+ if(type==='king')ok=Math.max(dx,dy)===1;
+ if(type==='queen')ok=dx===0||dy===0||dx===dy;
+ if(type==='rook')ok=dx===0||dy===0;
+ if(type==='bishop')ok=dx===dy;
+ if(type==='knight')ok=(dx===1&&dy===2)||(dx===2&&dy===1);
+ if(type==='pawn')ok=(x===c&&y===r-1);
+ if(ok)out.push(y+','+x);
+ }return out;
+}
+function render(){
+ const moves=legal(pos.r,pos.c,piece);board.innerHTML='';
+ for(let r=0;r<8;r++)for(let c=0;c<8;c++){
+ const s=document.createElement('button');s.type='button';s.className='sq '+((r+c)%2?'dark':'light');
+ s.style.border='0';s.style.padding='0';s.setAttribute('aria-label',files[c]+(8-r));
+ if(r===pos.r&&c===pos.c){s.classList.add('selected');s.textContent=symbols[piece];s.setAttribute('aria-label',piece+' at '+files[c]+(8-r));}
+ else if(moves.includes(r+','+c)){s.classList.add('move-target');s.setAttribute('aria-label','Possible move to '+files[c]+(8-r));}
+ s.addEventListener('click',()=>{if(moves.includes(r+','+c)){pos={r,c};render();document.getElementById('pieceFeedback').textContent='Moved to '+files[c]+(8-r)+'. Choose another square to explore.';}else{document.getElementById('pieceFeedback').textContent='That is not a legal movement pattern for this piece. Tap a marked square.';}});
+ board.appendChild(s);
+ }
+}
+document.getElementById('piecePicker').addEventListener('change',e=>{piece=e.target.value;render();document.getElementById('pieceFeedback').textContent='Selected: '+piece+'. Tap a marked square to see the movement.'});
+document.getElementById('resetPieceBoard').addEventListener('click',()=>{pos={r:4,c:3};render();document.getElementById('pieceFeedback').textContent='Position reset to d4.'});
+render();
+const checks=[...document.querySelectorAll('#chessChecklist input')];
+function update(){let n=0;checks.forEach(x=>{const done=localStorage.getItem('tasviaChessSkill_'+x.dataset.skill)==='1';x.checked=done;if(done)n++;});document.getElementById('chessProgress').textContent=n+' of 5 skills completed.'+(n===5?' Excellent work — beginner milestones completed!':' Keep practising one skill at a time.');}
+checks.forEach(x=>x.addEventListener('change',()=>{localStorage.setItem('tasviaChessSkill_'+x.dataset.skill,x.checked?'1':'0');update();}));update();
+})();
+</script>
+
 <h2>Frequently asked questions</h2>
 <h3>What is the right age to start learning chess?</h3><p>There is no single perfect age. A child can begin when they are interested and able to follow simple instructions. Start with short, playful lessons.</p>
 <h3>Does chess guarantee better academic marks?</h3><p>No. Chess can provide practice in concentration, planning and problem-solving, but it does not guarantee higher marks or replace regular study, sleep, exercise or play.</p>
