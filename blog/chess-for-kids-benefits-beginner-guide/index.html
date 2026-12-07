@@ -47,6 +47,42 @@
 <h2>Why choose guided chess training?</h2>
 <p>A structured learning environment can help beginners understand the rules in sequence, practise correct movement, learn basic tactics and receive supportive feedback. Group activities can also give children opportunities to play respectfully and learn from one another.</p>
 <div class="callout"><strong>At TASVIA Academy:</strong> Chess training is an opportunity for children to learn the game from the basics, practise regularly and build confidence through guided activities. Contact the academy for current batch availability, age suitability, timings and fees.</div>
+
+<style>
+.chess-lab{margin:34px 0;padding:24px;border:1px solid #E6EAF0;border-radius:18px;background:#F8FAFD}
+.chess-lab h2{margin-top:0!important}.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.lab-card{padding:18px;background:#fff;border:1px solid #E6EAF0;border-radius:14px}
+.lab-card h3{margin-top:0}.board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));width:min(100%,320px);aspect-ratio:1;margin:12px auto;border:3px solid #0A2147}
+.sq{display:grid;place-items:center;aspect-ratio:1;font-size:clamp(18px,4vw,29px);position:relative}.sq.light{background:#F3E8CE}.sq.dark{background:#9AABBD}.sq.knight{background:#F3C64D!important;outline:3px solid #A57608;outline-offset:-3px}.sq.target:after{content:"";width:28%;height:28%;border-radius:50%;background:#0A2147;opacity:.7}
+.lab-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.lab-btn{border:0;border-radius:9px;padding:10px 14px;background:#0A2147;color:#fff;font:700 .9rem inherit;cursor:pointer}.lab-btn.alt{background:#EFB52B;color:#0A2147}.lab-feedback{min-height:28px;text-align:center;color:#43556F;font-weight:700;margin:10px 0 0}.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}.quiz-options button{padding:12px;border:1px solid #D9E0EA;border-radius:10px;background:#fff;color:#0A2147;font-weight:700;cursor:pointer}.quiz-options button:hover{border-color:#EFB52B;background:#FFF9EC}.challenge-tag{display:inline-block;padding:4px 10px;border-radius:99px;background:#FFF2CC;color:#805A00;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:700px){.lab-grid{grid-template-columns:1fr}.chess-lab{padding:16px}}
+</style>
+<section class="chess-lab" aria-label="Interactive chess practice">
+<h2>Try a mini chess practice lab</h2>
+<p>Explore a knight’s movement and answer a quick daily chess question. No sign-in is needed.</p>
+<div class="lab-grid">
+<div class="lab-card"><h3>1. Explore the knight</h3><p>The knight moves in an L-shape: two squares in one direction and one square sideways. The highlighted dots show its legal destinations from the centre square.</p>
+<div class="board" id="knightBoard" role="img" aria-label="Chessboard showing a knight at d4 and its legal destination squares"></div>
+<div class="lab-actions"><button class="lab-btn" id="showKnight" type="button">Show knight moves</button><button class="lab-btn alt" id="resetKnight" type="button">Reset board</button></div>
+<p class="lab-feedback" id="knightFeedback" aria-live="polite">Tap “Show knight moves” to explore.</p></div>
+<div class="lab-card"><span class="challenge-tag">Daily chess challenge</span><h3 id="dailyTitle">Quick question</h3><p id="dailyQuestion">Which chess piece moves in an L-shape?</p>
+<div class="quiz-options" id="dailyOptions"><button type="button" data-answer="wrong">Bishop</button><button type="button" data-answer="correct">Knight</button><button type="button" data-answer="wrong">Rook</button><button type="button" data-answer="wrong">Pawn</button></div>
+<p class="lab-feedback" id="dailyFeedback" aria-live="polite">Choose one answer to check yourself.</p>
+<button class="lab-btn alt" id="newChallenge" type="button">Try another question</button></div>
+</div>
+</section>
+<script>
+(function(){
+const board=document.getElementById('knightBoard');if(!board)return;
+const targets=[[1,2],[1,4],[2,1],[2,5],[4,1],[4,5],[5,2],[5,4]];
+function draw(show){board.innerHTML='';for(let r=0;r<8;r++){for(let c=0;c<8;c++){const s=document.createElement('div');s.className='sq '+((r+c)%2?'dark':'light');if(r===4&&c===3){s.classList.add('knight');s.textContent='♘';s.setAttribute('aria-label','White knight on d4')}else if(show&&targets.some(([y,x])=>y===r&&x===c)){s.classList.add('target');s.setAttribute('aria-label','Knight can move here')}board.appendChild(s)}}}
+draw(false);document.getElementById('showKnight').addEventListener('click',()=>{draw(true);document.getElementById('knightFeedback').textContent='Great! A knight can jump to any of the 8 marked squares.'});document.getElementById('resetKnight').addEventListener('click',()=>{draw(false);document.getElementById('knightFeedback').textContent='Board reset. Try showing the knight moves again.'});
+const questions=[{q:'Which piece moves in an L-shape?',a:['Bishop','Knight','Rook','Pawn'],correct:1,why:'Correct! The knight moves two squares one way and one square sideways.'},{q:'Which piece can move in any straight direction, as far as the path is clear?',a:['Pawn','King','Queen','Knight'],correct:2,why:'Correct! The queen combines the rook’s and bishop’s movement.'},{q:'Which piece is the most important to protect?',a:['King','Rook','Bishop','Pawn'],correct:0,why:'Correct! The game is won by checkmating the opponent’s king.'},{q:'How many squares are on a standard chessboard?',a:['32','48','64','72'],correct:2,why:'Correct! An 8 by 8 board has 64 squares.'},{q:'Which piece moves diagonally forward one square when capturing?',a:['Rook','Pawn','Knight','King'],correct:1,why:'Correct! Pawns move forward but capture one square diagonally.'}];
+let last=-1;function next(){let idx=(new Date().getDate()+new Date().getMonth())%questions.length;if(idx===last)idx=(idx+1)%questions.length;last=idx;const q=questions[idx];document.getElementById('dailyQuestion').textContent=q.q;const box=document.getElementById('dailyOptions');box.innerHTML='';q.a.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.textContent=a;b.addEventListener('click',()=>{document.getElementById('dailyFeedback').textContent=i===q.correct?q.why:'Not quite. Try again — think about how each piece moves.';});box.appendChild(b)});document.getElementById('dailyFeedback').textContent='Choose one answer to check yourself.'}
+next();document.getElementById('newChallenge').addEventListener('click',next);
+})();
+</script>
+
 <h2>Frequently asked questions</h2>
 <h3>What is the right age to start learning chess?</h3><p>There is no single perfect age. A child can begin when they are interested and able to follow simple instructions. Start with short, playful lessons.</p>
 <h3>Does chess guarantee better academic marks?</h3><p>No. Chess can provide practice in concentration, planning and problem-solving, but it does not guarantee higher marks or replace regular study, sleep, exercise or play.</p>
