@@ -55,7 +55,7 @@ button,a,.cta,.navcta{ -webkit-tap-highlight-color:transparent }
   var code=q.get("code")||q.get("pcode")||q.get("parentCode")||q.get("student")||q.get("studentCode")||q.get("studentId")||q.get("id")||"";
   if(!code&&window.location.hash)code=String(window.location.hash).replace(/^#/,"");
   var u="https://apk.tasviaacademy.com/parent.html";
-  if(code)u+="?c="+encodeURIComponent(code);
+  if(code)u+="?code="+encodeURIComponent(code);
   location.replace(u);
 })();
 </script>
