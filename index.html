@@ -1986,17 +1986,23 @@ h1,h2,h3,h4,h5,h6,.sectionTitle{font-weight:700;letter-spacing:-.025em;line-heig
 
 
 <style id="tasvia-cofounder-team">
-.cofounderTeam{margin:34px auto 0;padding:30px 24px 26px;border:1px solid #e3b33c;border-radius:20px;background:linear-gradient(135deg,#fff 0%,#fffaf0 100%)}
-.cofounderHeading{text-align:center;margin-bottom:22px}
-.cofounderHeading h3{margin:8px 0;color:#082653;font:700 clamp(1.5rem,3vw,2rem) "Playfair Display",Georgia,serif}
-.cofounderHeading p{margin:0;color:#63718a}
-.cofounderGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.cofounderCard{display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 14px;border:1px solid #e5c46f;border-radius:15px;background:#fff;box-shadow:0 8px 22px rgba(8,38,83,.07)}
-.cofounderInitial{display:grid;place-items:center;width:58px;height:58px;border:2px solid #e5b83f;border-radius:50%;background:#082653;color:#f4c64e;font:700 1.7rem "Playfair Display",Georgia,serif}
-.cofounderCard h4{margin:13px 0 5px;color:#082653;font:700 1.2rem "Playfair Display",Georgia,serif;letter-spacing:.05em}
-.cofounderCard span{display:inline-block;padding:6px 15px;border-radius:999px;background:#082653;color:#fff;font-size:.82rem;font-weight:700}
-.cofounderCard small{margin-top:8px;color:#68758b;font-size:.8rem}
-@media(max-width:600px){.cofounderTeam{padding:24px 14px}.cofounderGrid{grid-template-columns:1fr;gap:12px}.cofounderCard{padding:17px 12px}.cofounderInitial{width:50px;height:50px}}
+/* Refined leadership cards: consistent alignment, readable titles and responsive spacing. */
+.cofounderTeam{width:100%;max-width:1080px;margin:38px auto 0;padding:clamp(24px,3.2vw,38px);border:1px solid #e7c66e;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#fffaf0 100%);box-shadow:0 14px 36px rgba(8,38,83,.07)}
+.cofounderHeading{text-align:center;max-width:680px;margin:0 auto 28px}
+.cofounderHeading .eyebrow{margin-bottom:8px;letter-spacing:.16em}
+.cofounderHeading h3{margin:0 0 9px;color:#082653;font:700 clamp(1.65rem,3vw,2.2rem)/1.15 "Playfair Display",Georgia,serif}
+.cofounderHeading p{margin:0;color:#63718a;font-size:.96rem;line-height:1.6}
+.cofounderGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.cofounderCard{position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:27px 20px 24px;border:1px solid #e6eaf0;border-radius:17px;background:#fff;box-shadow:0 8px 22px rgba(8,38,83,.055);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.cofounderCard:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#082653,#e9b936,#082653)}
+.cofounderCard:hover{transform:translateY(-4px);border-color:#dfbd60;box-shadow:0 16px 30px rgba(8,38,83,.11)}
+.cofounderInitial{flex:0 0 62px;display:grid;place-items:center;width:62px;height:62px;border:2px solid #e8c45b;border-radius:50%;background:linear-gradient(145deg,#082653,#123c70);color:#ffd45c;font:700 1.75rem/1 "Playfair Display",Georgia,serif;box-shadow:0 5px 14px rgba(8,38,83,.13)}
+.cofounderCard h4{margin:15px 0 10px;color:#082653;font:700 1.22rem/1.2 "Playfair Display",Georgia,serif;letter-spacing:.055em}
+.cofounderCard span{display:flex;align-items:center;justify-content:center;flex:1;width:100%;max-width:245px;min-height:54px;padding:9px 12px;border-radius:10px;background:#f2f5fa;color:#17365e;font-size:.84rem;font-weight:750;line-height:1.4;text-wrap:balance}
+.cofounderCard small{display:block;margin-top:10px;color:#8a640c;font-size:.79rem;font-weight:700;letter-spacing:.02em}
+@media(min-width:601px) and (max-width:900px){.cofounderGrid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:650px;margin:auto}.cofounderCard:last-child{grid-column:1/-1;width:calc(50% - 9px);justify-self:center}}
+@media(max-width:600px){.cofounderTeam{margin-top:28px;padding:24px 15px 18px;border-radius:18px}.cofounderHeading{margin-bottom:20px}.cofounderHeading p{font-size:.88rem}.cofounderGrid{grid-template-columns:1fr;gap:12px}.cofounderCard{min-height:0;padding:18px 16px 17px;display:grid;grid-template-columns:54px minmax(0,1fr);grid-template-rows:auto auto;column-gap:14px;align-items:center;text-align:left}.cofounderInitial{grid-row:1/3;width:52px;height:52px;flex-basis:52px;font-size:1.45rem}.cofounderCard h4{margin:0 0 5px;font-size:1.08rem}.cofounderCard span{grid-column:2;justify-content:flex-start;text-align:left;max-width:none;min-height:0;padding:5px 0;background:transparent;border-radius:0;font-size:.79rem;line-height:1.35}.cofounderCard small{grid-column:2;margin-top:4px}.cofounderCard:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.cofounderCard{transition:none}}
 </style>
 
 </head><body>
