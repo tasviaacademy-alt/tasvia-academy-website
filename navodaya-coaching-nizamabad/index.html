@@ -68,6 +68,62 @@ footer{background:#061a36;color:#dbe6f3;padding:22px 0;font-size:13px}footer .fo
 .jnv-pattern div{background:#f5f8fc;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;color:var(--navy);font-weight:800;font-size:14px}
 .jnv-pattern small{display:block;color:var(--muted);font-weight:500;font-size:12px}
 @media(max-width:650px){.jnv-seat-grid{grid-template-columns:1fr}.jnv-pattern{grid-template-columns:1fr 1fr}}
+
+/* Commercial seat and competition section */
+.jnv-admissions{background:linear-gradient(180deg,#f5f8fc 0%,#fff 100%);position:relative;overflow:hidden}
+.jnv-admission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.jnv-admission-card{position:relative;overflow:hidden;background:#fff;border:1px solid #e3eaf3;border-radius:20px;padding:27px;box-shadow:0 14px 38px #0826530d;display:flex;flex-direction:column;min-width:0}
+.jnv-admission-card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#efb52b,#f8d77e)}
+.jnv-class-nine:before{background:linear-gradient(90deg,#103b70,#5c8ab9)}
+.jnv-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.jnv-class-tag{display:inline-flex;padding:7px 12px;border-radius:999px;background:#fff4d7;color:#785500;font-size:11px;font-weight:900;letter-spacing:.1em}
+.jnv-class-nine .jnv-class-tag{background:#eaf1fa;color:#103b70}
+.jnv-card-symbol{width:43px;height:43px;border-radius:13px;background:#fff7e5;display:grid;place-items:center;font-size:21px}
+.jnv-class-nine .jnv-card-symbol{background:#edf3fb}
+.jnv-card-eyebrow{font-size:12px!important;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#8b6a1c!important;margin:0 0 7px!important}
+.jnv-class-nine .jnv-card-eyebrow{color:#456b98!important}
+.jnv-big-number{font-size:clamp(36px,5vw,52px);font-weight:900;letter-spacing:-.045em;line-height:1.05;color:var(--navy);margin:4px 0 8px}
+.jnv-big-number.jnv-vacancy{font-size:clamp(29px,4vw,42px);letter-spacing:-.03em}
+.jnv-admission-card h3{font:700 21px/1.25 "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 10px}
+.jnv-card-copy{font-size:14px;color:var(--muted);margin:0 0 20px}
+.jnv-stat-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.jnv-stat-row div{background:#fff8e8;border:1px solid #f3e6c5;border-radius:12px;padding:13px}
+.jnv-stat-row strong{display:block;font-size:25px;line-height:1.1;color:#876000}
+.jnv-stat-row span{display:block;font-size:11px;color:#74603a;margin-top:5px}
+.jnv-card-foot{border-top:1px solid #e9eef5;padding-top:14px;margin-top:17px;color:#617187;font-size:12px;line-height:1.55}
+.jnv-competition-panel{display:flex;gap:17px;align-items:flex-start;background:#082653;color:#fff;border-radius:17px;padding:22px 24px;margin:22px 0}
+.jnv-panel-icon{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:#ffffff18;color:#ffdb7d;display:grid;place-items:center;font-size:24px}
+.jnv-competition-panel h3{font:700 20px "Playfair Display",Georgia,serif;margin:0 0 6px;color:#fff}
+.jnv-competition-panel p{margin:0;color:#dce7f5;font-size:13px;line-height:1.65}
+.jnv-class-nine-detail,.jnv-pattern-panel{background:#fff;border:1px solid #e3eaf3;border-radius:18px;padding:24px;margin-top:20px;box-shadow:0 10px 30px #08265308}
+.jnv-detail-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}
+.jnv-detail-heading .kicker{margin-bottom:5px}
+.jnv-detail-heading h3{font:700 23px/1.2 "Playfair Display",Georgia,serif;color:var(--navy);margin:0}
+.jnv-detail-label,.jnv-total-marks{display:inline-flex;align-items:center;border-radius:999px;background:#fff5dc;color:#765400;padding:8px 12px;font-size:11px;font-weight:800;white-space:nowrap}
+.jnv-school-status-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.jnv-status-card{border-radius:13px;padding:17px;border:1px solid #e8edf4}
+.jnv-status-excluded{background:#fff8f6;border-color:#f0dfd9}
+.jnv-status-check{background:#f5f8fd;border-color:#dfe8f3}
+.jnv-status-count{display:inline-block;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:9px;color:#9c563d}
+.jnv-status-check .jnv-status-count{color:#315f91}
+.jnv-status-card strong{display:block;color:var(--navy);font-size:15px}
+.jnv-status-card p{font-size:13px;color:var(--muted);margin:7px 0 0;line-height:1.6}
+.jnv-total-marks{background:#edf3fb;color:#234c79}
+.jnv-pattern-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.jnv-subject-card{border:1px solid #e7edf5;border-radius:13px;padding:15px;background:#fbfcfe;min-width:0}
+.jnv-subject-icon{width:31px;height:31px;display:grid;place-items:center;border-radius:9px;background:#fff1ca;color:#795800;font-weight:900;margin-bottom:12px}
+.jnv-subject-card strong{display:block;font-size:13px;color:var(--navy);min-height:38px}
+.jnv-subject-card b{display:block;font-size:25px;line-height:1.1;color:var(--navy);margin-top:8px}
+.jnv-subject-card small{font-size:10px;color:var(--muted)}
+.jnv-subject-bar{height:5px;background:#e7edf5;border-radius:99px;margin-top:12px;overflow:hidden}
+.jnv-subject-bar i{display:block;height:100%;background:linear-gradient(90deg,#d39a16,#f0c85c);border-radius:99px}
+.jnv-official-note{display:flex;gap:12px;align-items:flex-start;background:#fff8e8;border:1px solid #f1e1b9;border-radius:13px;padding:15px 18px;margin-top:20px;color:#624a12}
+.jnv-official-note>span{font-size:20px;color:#9a710b;line-height:1.3}
+.jnv-official-note p{font-size:12px;line-height:1.65;margin:0;color:#624a12}
+.jnv-official-note a{font-weight:800;color:#173f70;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.jnv-admission-grid{grid-template-columns:1fr}.jnv-pattern-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.jnv-admission-card{padding:21px;border-radius:16px}.jnv-class-nine-detail,.jnv-pattern-panel{padding:18px}.jnv-detail-heading{align-items:flex-start;flex-direction:column}.jnv-school-status-grid{grid-template-columns:1fr}.jnv-competition-panel{padding:18px;gap:12px}.jnv-admission-card h3{font-size:19px}}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"https://www.tasviaacademy.com/#organization","name":"TASVIA Academy","url":"https://www.tasviaacademy.com/","logo":"https://www.tasviaacademy.com/assets/logo.png","telephone":"+91-78421-38739","email":"tasviaacademy@gmail.com","address":{"@type":"PostalAddress","streetAddress":"2nd Floor, Srinivasa Nilayam, Road No. 1, Gangasthan Phase 2","addressLocality":"Nizamabad","addressRegion":"Telangana","postalCode":"503003","addressCountry":"IN"},"areaServed":{"@type":"City","name":"Nizamabad"}},{"@type":"WebPage","@id":"https://www.tasviaacademy.com/navodaya-coaching-nizamabad#webpage","url":"https://www.tasviaacademy.com/navodaya-coaching-nizamabad","name":"Navodaya Coaching in Nizamabad | JNVST Class 6 Preparation | TASVIA Academy","description":"JNVST Class 6 entrance preparation in Nizamabad with concept learning, Mental Ability, Arithmetic, Language practice, assessments and parent updates.","about":{"@id":"https://www.tasviaacademy.com/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.tasviaacademy.com/"},{"@type":"ListItem","position":2,"name":"Navodaya Coaching in Nizamabad","item":"https://www.tasviaacademy.com/navodaya-coaching-nizamabad"}]},{"@type":"Course","name":"Navodaya Class VI Entrance Preparation","description":"Structured foundation learning, Mental Ability, Arithmetic, Language practice, revision and mock-test preparation for the Jawahar Navodaya Vidyalaya Selection Test.","provider":{"@id":"https://www.tasviaacademy.com/#organization"}}]}
@@ -93,14 +149,70 @@ footer{background:#061a36;color:#dbe6f3;padding:22px 0;font-size:13px}footer .fo
 <article class="facility-card"><div class="facility-icon" aria-hidden="true">👕</div><div><h3>Uniforms & Student Essentials</h3><p>Uniforms and textbooks are included in the free-education provisions described by NVS. Other personal or hostel items follow the concerned Vidyalaya's rules.</p></div></article>
 </div><div class="facility-note"><strong>Free education from Class VI to XII:</strong> NVS provides education free of charge, including boarding and lodging, uniforms and textbooks. A Vidyalaya Vikas Nidhi (VVN) contribution of <strong>₹600 per month</strong> is collected only from applicable students in Classes IX–XII. <strong>VVN-exempt students:</strong> SC/ST students, students with disabilities (Divyang), all girl students and students from BPL families. <strong>Wards of Government employees:</strong> for non-exempt students, the contribution is ₹1,500 per month or the actual Children Education Allowance received by the parent, whichever is less, subject to a minimum of ₹600 per month. These are the provisions stated in the NVS JNVST 2027 prospectus; amounts and exemptions must be reconfirmed in the prospectus for the relevant admission year. <a href="https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf" target="_blank" rel="noopener">Read the official NVS JNVST 2027 prospectus ↗</a></div></div></section>
 
-<section id="navodaya-seats-telangana"><div class="wrap"><div class="section-head"><div class="kicker">Seats & competition · Telangana</div><h2>How many Navodaya seats are available?</h2><p>Understand the difference between Class VI fresh admission and Class IX lateral-entry admission before planning your preparation.</p></div>
-<div class="jnv-seat-grid">
-<article class="jnv-seat-card"><div class="kicker">Class VI · JNVST</div><div class="jnv-seat-number">Up to 1,200</div><h3>Theoretical maximum across Telangana</h3><p>15 functional JNVs × up to 80 new students per school = 1,200. NVS says a JNV may admit up to 80 students in Class VI, subject to available facilities and the applicable admission rules.</p><ul><li>At least 75% of seats are earmarked for rural candidates.</li><li>At least one-third of seats are for girls.</li><li>Selection is district/JNV-wise, not one common Telangana-wide merit list.</li></ul></article>
-<article class="jnv-seat-card"><div class="kicker">Class IX · Lateral Entry</div><div class="jnv-seat-number">Vacancy-based</div><h3>No fixed annual seat count</h3><p>Class IX admission is only against vacancies available in the particular JNV. The number can change each year and school-wise; students do not compete for a fixed 80-seat intake.</p><ul><li>The 2027–28 provisional vacancy information does not list Telangana vacancies.</li><li>Six Telangana JNVs are excluded from the Class IX test in the 2027–28 notification: Bhadradri Kothagudem, Jagtial, Mahabubnagar, Medchal–Malkajgiri, Nizamabad and Suryapet.</li><li>The other nine functional JNVs are not on that exclusion list: Kamareddy, Karimnagar, Khammam, Kumuram Bheem Asifabad, Nalgonda, Ranga Reddy, Siddipet, Warangal and Nagarkurnool. However, the 2027–28 provisional vacancy annexure does not list Telangana seats.</li><li>Always verify the latest school-wise vacancy annexure before applying.</li></ul></article>
+<section class="jnv-admissions" id="navodaya-seats-telangana">
+<div class="wrap">
+  <div class="section-head">
+    <div class="kicker">Admission overview · Telangana</div>
+    <h2>Navodaya Seats & Competition</h2>
+    <p>A clear guide to Class VI fresh admission and Class IX lateral entry, based on the published NVS information for the 2027–28 admission cycle.</p>
+  </div>
+
+  <div class="jnv-admission-grid">
+    <article class="jnv-admission-card jnv-class-six">
+      <div class="jnv-card-top"><span class="jnv-class-tag">CLASS VI</span><span class="jnv-card-symbol" aria-hidden="true">🎓</span></div>
+      <p class="jnv-card-eyebrow">JNVST · Fresh admission</p>
+      <div class="jnv-big-number">1,200</div>
+      <h3>Up to 1,200 seats – theoretical Telangana maximum</h3>
+      <p class="jnv-card-copy">15 functional JNVs × up to 80 Class VI admissions per school. Actual intake is subject to school capacity and the official NVS selection process.</p>
+      <div class="jnv-stat-row">
+        <div><strong>75%</strong><span>Minimum rural quota</span></div>
+        <div><strong>⅓</strong><span>Minimum seats for girls</span></div>
+      </div>
+      <div class="jnv-card-foot">Selection is linked to the eligible district JNV. It is not one pooled Telangana-wide seat list.</div>
+    </article>
+
+    <article class="jnv-admission-card jnv-class-nine">
+      <div class="jnv-card-top"><span class="jnv-class-tag">CLASS IX</span><span class="jnv-card-symbol" aria-hidden="true">📘</span></div>
+      <p class="jnv-card-eyebrow">Lateral Entry · Vacancy-based</p>
+      <div class="jnv-big-number jnv-vacancy">School-wise</div>
+      <h3>No fixed annual seat count</h3>
+      <p class="jnv-card-copy">Admission is offered only against vacancies in individual JNVs. The 2027–28 provisional vacancy annexure does not list Telangana seats.</p>
+      <div class="jnv-card-foot">Do not assume every JNV has a Class IX vacancy. Confirm the latest official vacancy list before applying.</div>
+    </article>
+  </div>
+
+  <div class="jnv-competition-panel">
+    <div class="jnv-panel-icon" aria-hidden="true">◎</div>
+    <div><h3>How does the competition work?</h3><p>Class VI candidates are considered for the JNV linked to their eligible district, subject to rural/urban and category rules. Class IX candidates compete only for notified vacancies in the eligible school. NVS does not provide a verified current Telangana applicant-to-seat ratio in the prospectus, so we do not publish an estimated competition number.</p></div>
+  </div>
+
+  <div class="jnv-class-nine-detail">
+    <div class="jnv-detail-heading"><div><div class="kicker">Class IX · 2027–28</div><h3>Know the school-wise eligibility position</h3></div><span class="jnv-detail-label">Check vacancies first</span></div>
+    <div class="jnv-school-status-grid">
+      <div class="jnv-status-card jnv-status-excluded">
+        <span class="jnv-status-count">6 schools</span><strong>Not included in the Class IX test list</strong>
+        <p>Bhadradri Kothagudem, Jagtial, Mahabubnagar, Medchal–Malkajgiri, Nizamabad and Suryapet.</p>
+      </div>
+      <div class="jnv-status-card jnv-status-check">
+        <span class="jnv-status-count">9 schools</span><strong>Not on the exclusion list</strong>
+        <p>Kamareddy, Karimnagar, Khammam, Kumuram Bheem Asifabad, Nalgonda, Ranga Reddy, Siddipet, Warangal and Nagarkurnool. This does not confirm vacancies; the provisional annexure lists no Telangana seats.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="jnv-pattern-panel">
+    <div class="jnv-detail-heading"><div><div class="kicker">Class IX entrance test</div><h3>Exam pattern · 100 marks</h3></div><span class="jnv-total-marks">100 Questions · 100 Marks</span></div>
+    <div class="jnv-pattern-grid">
+      <div class="jnv-subject-card"><span class="jnv-subject-icon">∑</span><strong>Mathematics</strong><b>35</b><small>Questions & marks</small><div class="jnv-subject-bar"><i style="width:100%"></i></div></div>
+      <div class="jnv-subject-card"><span class="jnv-subject-icon">⚗</span><strong>General Science</strong><b>35</b><small>Questions & marks</small><div class="jnv-subject-bar"><i style="width:100%"></i></div></div>
+      <div class="jnv-subject-card"><span class="jnv-subject-icon">A</span><strong>English</strong><b>15</b><small>Questions & marks</small><div class="jnv-subject-bar"><i style="width:43%"></i></div></div>
+      <div class="jnv-subject-card"><span class="jnv-subject-icon">अ</span><strong>Hindi</strong><b>15</b><small>Questions & marks</small><div class="jnv-subject-bar"><i style="width:43%"></i></div></div>
+    </div>
+  </div>
+
+  <div class="jnv-official-note"><span aria-hidden="true">ⓘ</span><p><strong>Important:</strong> Seat figures, school eligibility and vacancies are based on the published 2027–28 information and may change in later admission cycles. The 1,200 Class VI figure is a theoretical maximum, not a confirmed allotment. Always read the latest NVS notification and school-wise annexure. <a href="https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf" target="_blank" rel="noopener">View official NVS prospectus ↗</a></p></div>
 </div>
-<div class="jnv-seat-note"><strong>What does “competition” mean?</strong> There is no single statewide seat pool. For Class VI, candidates apply to the JNV linked to their eligible district and compete under the applicable rural, urban and category rules. For Class IX, candidates compete only for notified vacancies in the eligible JNV. NVS does not publish a reliable current Telangana applicant-to-seat ratio in the prospectus, so TASVIA does not quote an unverified competition figure.</div>
-<div class="content" style="max-width:850px;margin:34px auto 0"><h3>Class IX entrance test pattern</h3><p>The lateral-entry test has 100 questions for 100 marks:</p><div class="jnv-pattern"><div>Mathematics<small>35 questions · 35 marks</small></div><div>General Science<small>35 questions · 35 marks</small></div><div>English<small>15 questions · 15 marks</small></div><div>Hindi<small>15 questions · 15 marks</small></div></div><p style="font-size:13px;margin-top:12px">Pattern and vacancy details are specific to the 2027–28 admission notification and may change for later cycles.</p></div>
-</div></section>
+</section>
 <section class="soft" id="navodaya-schools-telangana"><div class="wrap"><div class="section-head"><div class="kicker">District-wise school directory</div><h2>Jawahar Navodaya Vidyalaya Schools in Telangana</h2><p>Find the districts in Telangana where Navodaya Vidyalayas have been sanctioned. This list helps parents identify the relevant district school; it is not a list of campus street addresses.</p></div><div class="jnv-table-wrap"><table class="jnv-table"><thead><tr><th scope="col">No.</th><th scope="col">District</th><th scope="col">Status in official Lok Sabha reply (2 Feb 2026)</th></tr></thead><tbody>
 <tr><td>1</td><td>Kamareddy</td><td class="jnv-status">Functional</td></tr>
 <tr><td>2</td><td>Karimnagar</td><td class="jnv-status">Functional</td></tr>
