@@ -18,10 +18,37 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
  .performanceAnalysis{max-width:680px;margin:18px auto;padding:18px;text-align:left;border:1px solid var(--line);border-radius:13px;background:#F8FAFD}.performanceAnalysis h4{margin:0 0 12px;color:var(--navy);font:700 1.1rem "Playfair Display",Georgia,serif}.performanceGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.performanceCard{padding:11px;border:1px solid var(--line);border-radius:9px;background:#fff}.performanceCard b{display:block;color:var(--navy);font-size:.82rem}.performanceCard span{font-size:.8rem;color:var(--muted)}.performanceTip{margin:12px 0 0;padding:11px;border-radius:9px;background:#FFF4D5;color:#5E4813;font-size:.82rem}@media(max-width:560px){.performanceGrid{grid-template-columns:1fr}}.mistakeEntry{padding:10px 0;border-bottom:1px solid #E5EAF1}.mistakeEntry:last-child{border-bottom:0}.mistakeEntry b{display:block;color:#172B4D}.mistakeEntry small{color:#63728A}.mistakeDetail{margin-top:5px;color:#63728A;font-size:.8rem}.mistakeEntry p{margin:6px 0 0;color:#35445D;font-size:.84rem;line-height:1.45}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"TASVIA Academy Practice Zone","url":"https://www.tasviaacademy.com/practice-zone/","description":"Interactive student practice quizzes in GK, EVS, Mental Ability and Mathematics."}</script>
+<style id="tasvia-current-affairs-styles">
+.currentAffairsSection{padding:42px 0 48px;background:linear-gradient(180deg,#f5f8fc,#fff)}
+.currentAffairsHeading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:20px}
+.currentAffairsEyebrow{font-size:.68rem;letter-spacing:.16em;font-weight:900;color:#a57608}
+.currentAffairsHeading h2{font:700 clamp(1.8rem,3vw,2.35rem)/1.1 'Playfair Display',Georgia,serif;color:#0a2147;margin:5px 0 7px}
+.currentAffairsHeading p{margin:0;color:#63728a;font-size:.9rem}
+.currentAffairsDate{flex:0 0 auto;padding:8px 12px;border-radius:999px;background:#fff2cf;color:#73520a;font-size:.73rem;font-weight:800}
+.currentAffairsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.currentAffairsCard{display:flex;flex-direction:column;gap:9px;min-width:0;padding:18px;background:#fff;border:1px solid #e5eaf1;border-radius:14px;box-shadow:0 8px 22px rgba(10,33,71,.045)}
+.currentAffairsCardTop{display:flex;align-items:center;gap:8px;color:#9b710d;font-size:.7rem;font-weight:900;letter-spacing:.04em}
+.currentAffairsCardTop span:first-child{font-size:1.1rem}
+.currentAffairsCard h3{font:700 1.08rem/1.3 'Playfair Display',Georgia,serif;color:#0a2147;margin:0}
+.currentAffairsCard p{margin:0;color:#53647d;font-size:.84rem;line-height:1.6}
+.currentAffairsSource{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:9px;border-top:1px solid #edf0f4;color:#7a8799;font-size:.7rem}
+.currentAffairsSource a{color:#0a376d;font-weight:800;text-decoration:none;white-space:nowrap}
+.currentAffairsSource a:hover{text-decoration:underline}
+.currentAffairsLoading{grid-column:1/-1;margin:0;padding:18px;background:#fff;border:1px solid #e5eaf1;border-radius:12px;color:#63728a}
+.currentAffairsFoot{margin:14px 0 0;color:#7a8799;font-size:.72rem}
+@media(max-width:650px){.currentAffairsSection{padding:32px 0}.currentAffairsHeading{display:block}.currentAffairsDate{display:inline-flex;margin-top:12px}.currentAffairsGrid{grid-template-columns:1fr}.currentAffairsCard{padding:15px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap nav"><a class="brand" href="/"><img src="/assets/logo.png" alt="TASVIA Academy logo"><span><strong>TASVIA ACADEMY</strong><small>INSPIRE • LEARN • GROW • SUCCEED</small></span></a><nav class="navlinks" aria-label="Main navigation"><a href="/">Home</a><a href="/navodaya-coaching-nizamabad">Navodaya</a><a href="/sainik-school-coaching-nizamabad">Sainik School</a><a href="/blog/">Learning Hub</a></nav><a class="pillbtn" href="https://wa.me/917842138739?text=Hello%20TASVIA%20Academy%2C%20I%20need%20practice%20and%20coaching%20details." target="_blank" rel="noopener">Enquire Now</a></div></header>
 <section class="hero"><div class="wrap"><div class="crumb"><a href="/">Home</a> &nbsp;›&nbsp; <a href="/blog/">Learning Hub</a> &nbsp;›&nbsp; Practice Zone</div><div class="eyebrow">TASVIA ACADEMY · STUDENT PRACTICE</div><h1>Welcome to the <span>Practice Zone.</span></h1><p>Choose a subject, answer the questions and learn from instant explanations. Practise regularly to build accuracy, confidence and better exam habits.</p><div class="heroBadges"><span>✓ Instant feedback</span><span>✓ Topic-wise practice</span><span>✓ Free learning resource</span></div></div></section>
+<section class="currentAffairsSection" id="current-affairs" aria-labelledby="currentAffairsTitle">
+ <div class="wrap">
+  <div class="currentAffairsHeading"><div><span class="currentAffairsEyebrow">TASVIA DAILY UPDATE</span><h2 id="currentAffairsTitle">Daily Current Affairs</h2><p>Important India and world updates, explained in simple language for students.</p></div><span class="currentAffairsDate" id="currentAffairsDate" aria-live="polite">Loading latest updates…</span></div>
+  <div class="currentAffairsGrid" id="currentAffairsGrid" aria-live="polite"><p class="currentAffairsLoading">Loading current affairs…</p></div>
+  <p class="currentAffairsFoot">Read the source for full details. Current-affairs questions are based on the updates shown above.</p>
+ </div>
+</section>
 <main class="main"><div class="wrap layout">
 <aside class="subjects"><h2>Choose your subject</h2><div class="subjectList">
 <button class="subjectBtn" data-subject="gk" aria-pressed="true"><span class="subjectIcon">GK</span><span>General Knowledge<small>Everyday awareness</small></span></button>
@@ -333,11 +360,41 @@ const dailyPool=[...quizSets.gk.questions,...quizSets.evs.questions];
 const dayNumber=Math.floor(Date.now()/86400000);
 const dailyQuestions=Array.from({length:5},(_,i)=>dailyPool[(dayNumber*5+i)%dailyPool.length]);
 quizSets.daily={title:"Daily GK + EVS Challenge",description:"A fresh mixed set of five GK and EVS questions each day.",topic:"DAILY GK + EVS",questions:dailyQuestions};
+function renderCurrentAffairsFeed(feed){
+ const grid=document.getElementById("currentAffairsGrid");
+ const dateNode=document.getElementById("currentAffairsDate");
+ if(!grid)return;
+ const items=Array.isArray(feed.items)?feed.items.filter(item=>item&&typeof item.title==="string"&&typeof item.text==="string"):[];
+ if(dateNode){
+  const parsed=new Date((feed.date||"")+"T00:00:00");
+  dateNode.textContent=isNaN(parsed.getTime())?"Latest updates":"Updated "+new Intl.DateTimeFormat("en-IN",{day:"numeric",month:"long",year:"numeric"}).format(parsed);
+ }
+ if(!items.length){
+  const message=document.createElement("p");message.className="currentAffairsLoading";message.textContent="Current affairs updates are temporarily unavailable. Please check again soon.";grid.replaceChildren(message);return;
+ }
+ grid.replaceChildren();
+ items.forEach(item=>{
+  const card=document.createElement("article");card.className="currentAffairsCard";
+  const top=document.createElement("div");top.className="currentAffairsCardTop";
+  const icon=document.createElement("span");icon.textContent=item.icon||"📰";
+  const category=document.createElement("span");category.textContent=item.category||"Current Affairs";
+  top.append(icon,category);
+  const title=document.createElement("h3");title.textContent=item.title;
+  const body=document.createElement("p");body.textContent=item.text;
+  const source=document.createElement("div");source.className="currentAffairsSource";
+  const sourceName=document.createElement("span");sourceName.textContent=item.source||"Source details";source.append(sourceName);
+  if(typeof item.sourceUrl==="string"&&item.sourceUrl.indexOf("https://")===0){
+   const link=document.createElement("a");link.href=item.sourceUrl;link.target="_blank";link.rel="noopener noreferrer";link.textContent="Read source ↗";source.append(link);
+  }
+  card.append(top,title,body,source);grid.append(card);
+ });
+}
 async function loadCurrentAffairsQuiz(){
  try{
   const response=await fetch("/current-affairs.json",{cache:"no-store"});
   if(!response.ok)throw new Error("Current affairs feed unavailable");
   const feed=await response.json();
+  renderCurrentAffairsFeed(feed);
   if(!Array.isArray(feed.quiz)||feed.quiz.length<1)return;
   const questions=feed.quiz.filter(q=>q&&typeof q.q==="string"&&Array.isArray(q.o)&&Number.isInteger(q.a)&&q.a>=0&&q.a<q.o.length).map(q=>({q:q.q,o:q.o,a:q.a,e:q.e||"Review the daily current-affairs update and its source."}));
   if(!questions.length)return;
