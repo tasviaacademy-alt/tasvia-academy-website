@@ -1,98 +1,103 @@
 {
-  "date": "2026-10-31",
+  "date": "2026-12-13",
   "title": "Daily Current Affairs",
   "items": [
     {
+      "category": "International Trade",
+      "icon": "🌐",
+      "title": "India and Canada conclude CEPA negotiations",
+      "text": "India and Canada announced the successful conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA). Both countries will work towards signing the agreement in 2027 and have set a shared bilateral trade ambition of CAD 70 billion by 2030.",
+      "source": "Press Information Bureau, 13 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=1&reg=48"
+    },
+    {
+      "category": "Trade & Economy",
+      "icon": "📈",
+      "title": "Canada to remove tariffs on 97.77% of tariff lines under CEPA",
+      "text": "Under the proposed India–Canada CEPA, Canada will eliminate tariffs on 97.77% of its tariff lines, covering 99.64% of trade value. The agreement is intended to improve market access and strengthen supply chains.",
+      "source": "Press Information Bureau, 13 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984&lang=1&reg=3"
+    },
+    {
       "category": "Science & Technology",
-      "icon": "🛰️",
-      "title": "ISRO launches NVS-03 navigation satellite",
-      "text": "ISRO successfully launched the NVS-03 navigation satellite aboard the GSLV-F18. The satellite is part of the NavIC navigation system.",
-      "source": "Akashvani News, 31 Oct 2026"
+      "icon": "🚁",
+      "title": "National Military Drone Technology Hub launched at IIT Kanpur",
+      "text": "The Ministry of Defence announced an initial funding of ₹500 crore for the National Military Drone Technology Hub at IIT Kanpur. The hub will support indigenous drone and counter-drone research and development.",
+      "source": "Press Information Bureau, Ministry of Defence, 13 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349045&lang=1&reg=3"
     },
     {
-      "category": "Defence",
-      "icon": "✈️",
-      "title": "Ashutosh Dixit takes charge as Chief of the Air Staff",
-      "text": "Air Chief Marshal Ashutosh Dixit assumed charge as the 29th Chief of the Air Staff, succeeding Air Chief Marshal A. P. Singh.",
-      "source": "Akashvani News, 31 Oct 2026"
+      "category": "Environment",
+      "icon": "🌊",
+      "title": "Cabinet approves India's ratification of the BBNJ Agreement",
+      "text": "The Union Cabinet approved India's ratification of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement, also called the High Seas Treaty. It supports conservation and sustainable use of marine biodiversity in areas beyond national jurisdiction.",
+      "source": "Press Information Bureau, Ministry of Earth Sciences, 10 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&lang=1&reg=3"
     },
     {
-      "category": "Economy",
-      "icon": "🏦",
-      "title": "Government forms banking reform committee",
-      "text": "The Government of India constituted a High Level Committee on Banking for Viksit Bharat to recommend banking-sector reforms.",
-      "source": "Press Information Bureau, 30 Oct 2026"
-    },
-    {
-      "category": "Digital Payments",
-      "icon": "💳",
-      "title": "UPI enabled for selected overseas online bookings",
-      "text": "UPI acceptance has been enabled for online bookings at At the Top, Burj Khalifa and Resorts World Sentosa.",
-      "source": "Press Information Bureau, 30 Oct 2026"
-    },
-    {
-      "category": "Sports",
-      "icon": "🥇",
-      "title": "Manisha Bhanwala wins historic wrestling world title",
-      "text": "Manisha Bhanwala became the first Indian woman to win gold at the Senior World Wrestling Championships.",
-      "source": "Akashvani News, 30 Oct 2026"
+      "category": "Health & Economy",
+      "icon": "🏥",
+      "title": "Household out-of-pocket share of health spending falls to 42.7%",
+      "text": "India's National Health Accounts 2023–24 report that out-of-pocket expenditure fell to 42.7% of total health expenditure, compared with 64.2% in 2013–14. The figures describe the share paid directly by households.",
+      "source": "Press Information Bureau, Ministry of Health & Family Welfare, 12 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348661&lang=1&reg=3"
     }
   ],
   "quiz": [
     {
-      "q": "Which satellite was launched aboard GSLV-F18?",
-      "a": 0,
+      "q": "India concluded CEPA negotiations with which country?",
+      "a": 1,
       "o": [
-        "NVS-03",
-        "GSAT-7A",
-        "Cartosat-3",
-        "INSAT-3DS"
+        "Australia",
+        "Canada",
+        "Japan",
+        "France"
       ],
-      "e": "NVS-03 is part of India's NavIC navigation satellite system."
+      "e": "India and Canada announced the conclusion of negotiations for their Comprehensive Economic Partnership Agreement on 13 December 2026."
     },
     {
-      "q": "Which navigation system is NVS-03 part of?",
-      "a": 0,
+      "q": "India and Canada aim to work towards signing the CEPA in which year?",
+      "a": 2,
       "o": [
-        "NavIC",
-        "GAGAN",
-        "GPS",
-        "GLONASS"
+        "2026",
+        "2028",
+        "2027",
+        "2030"
       ],
-      "e": "NavIC is India's regional satellite navigation system."
+      "e": "The two countries said they will work towards signing the CEPA in 2027."
     },
     {
-      "q": "Who took charge as the 29th Chief of the Air Staff?",
+      "q": "Where was the National Military Drone Technology Hub launched?",
       "a": 0,
       "o": [
-        "Air Chief Marshal Ashutosh Dixit",
-        "Air Chief Marshal A. P. Singh",
-        "General Upendra Dwivedi",
-        "Admiral Dinesh K. Tripathi"
+        "IIT Kanpur",
+        "IIT Madras",
+        "IIT Delhi",
+        "IIT Hyderabad"
       ],
-      "e": "Air Chief Marshal Ashutosh Dixit took charge as the 29th Chief of the Air Staff."
+      "e": "The National Military Drone Technology Hub was launched at IIT Kanpur with initial funding of ₹500 crore."
     },
     {
-      "q": "Which organisation announced the High Level Committee on Banking for Viksit Bharat?",
-      "a": 0,
+      "q": "The BBNJ Agreement is also known by which name?",
+      "a": 3,
       "o": [
-        "Government of India",
-        "Reserve Bank of India",
-        "NITI Aayog",
-        "SEBI"
+        "Paris Agreement",
+        "Montreal Protocol",
+        "Ramsar Convention",
+        "High Seas Treaty"
       ],
-      "e": "The Government of India constituted the High Level Committee on Banking for Viksit Bharat."
+      "e": "BBNJ stands for Biodiversity Beyond National Jurisdiction and is also called the High Seas Treaty."
     },
     {
-      "q": "Which Indian wrestler won a historic Senior World Wrestling Championships gold?",
-      "a": 0,
+      "q": "What was India's out-of-pocket share of total health expenditure in 2023–24?",
+      "a": 1,
       "o": [
-        "Manisha Bhanwala",
-        "Vinesh Phogat",
-        "Antim Panghal",
-        "Sakshi Malik"
+        "64.2%",
+        "42.7%",
+        "28.6%",
+        "51.0%"
       ],
-      "e": "Manisha Bhanwala won the historic Senior World Wrestling Championships gold."
+      "e": "The National Health Accounts 2023–24 reported that out-of-pocket expenditure was 42.7% of total health expenditure."
     }
   ]
 }
