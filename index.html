@@ -2452,6 +2452,21 @@ document.addEventListener("DOMContentLoaded",function(){
 
 
 
+<style id="tasvia-admission-quickstart">
+.admissionQuickStart{margin:28px 0 30px;padding:24px;background:linear-gradient(135deg,#082653 0%,#123a6d 100%);border-radius:20px;box-shadow:0 16px 38px rgba(8,38,83,.13);color:#fff}
+.admissionQuickHeading{display:grid;gap:5px;margin-bottom:17px}.admissionQuickHeading>span{font-size:.68rem;letter-spacing:.16em;font-weight:900;color:#ffd15b}.admissionQuickHeading>b{font:700 clamp(1.2rem,2.5vw,1.65rem)/1.2 'Playfair Display',Georgia,serif;color:#fff}.admissionQuickHeading>small{color:#d7e2f1;font-size:.86rem}
+.admissionQuickGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.admissionQuickCard{display:flex;align-items:center;gap:11px;min-width:0;padding:15px 13px;border:1px solid rgba(255,255,255,.2);border-radius:13px;background:rgba(255,255,255,.08);color:#fff;text-decoration:none;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.admissionQuickCard:hover{transform:translateY(-3px);background:rgba(255,255,255,.15);border-color:#ffd15b}
+.admissionQuickIcon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:11px;background:#ffd15b;color:#082653;font-size:1.15rem;font-weight:900}
+.admissionQuickCard>span:nth-child(2){display:grid;gap:3px;min-width:0}.admissionQuickCard b{font-size:.82rem;line-height:1.25}.admissionQuickCard small{font-size:.69rem;color:#dce7f5;line-height:1.3}.admissionQuickCard i{margin-left:auto;color:#ffd15b;font-style:normal;font-size:1.15rem}
+.admissionTrialBanner{display:flex;align-items:center;gap:13px;margin-top:14px;padding:13px 15px;border-radius:12px;background:#fff9ed;color:#082653}
+.admissionTrialIcon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;border-radius:50%;background:#efb52b;color:#082653;font:800 1.15rem 'Playfair Display',Georgia,serif}
+.admissionTrialBanner>div{display:grid;gap:2px;min-width:0}.admissionTrialBanner b{font-size:.86rem}.admissionTrialBanner small{font-size:.75rem;color:#5d6d86}
+.admissionTrialBanner>a{margin-left:auto;white-space:nowrap;padding:10px 13px;border-radius:8px;background:#082653;color:#fff;text-decoration:none;font-size:.76rem;font-weight:800}
+@media(max-width:900px){.admissionQuickGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.admissionQuickStart{padding:17px;margin:22px 0}.admissionQuickGrid{grid-template-columns:1fr;gap:9px}.admissionQuickCard{padding:12px}.admissionTrialBanner{align-items:flex-start;flex-wrap:wrap}.admissionTrialBanner>div{flex:1}.admissionTrialBanner>a{margin-left:55px}}
+</style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#founder">Founder</a><details class="navDropdown"><summary>Programmes <span aria-hidden="true">⌄</span></summary><div class="navDropdownMenu"><a href="#programs">All Programmes</a><a href="/tuition-classes-nizamabad">Tuition Classes</a><a href="/abacus-classes-nizamabad">Foundation &amp; Abacus</a><a href="/navodaya-coaching-nizamabad">Navodaya Coaching</a><a href="/sainik-school-coaching-nizamabad">Sainik School Coaching</a><a href="/german-language-classes-nizamabad">German Language</a></div></details><a href="#why">Why TASVIA</a><a href="/blog/">Blog</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><details class="mobileNavGroup"><summary>Explore TASVIA</summary><a href="/about/">About TASVIA</a><a href="/admissions/">Admissions</a><a href="/faq/">FAQs</a><a href="#programs">All Programmes</a><a href="/tuition-classes-nizamabad">Tuition Classes</a><a href="/abacus-classes-nizamabad">Foundation &amp; Abacus</a><a href="/navodaya-coaching-nizamabad">Navodaya Coaching</a><a href="/sainik-school-coaching-nizamabad">Sainik School Coaching</a><a href="/german-language-classes-nizamabad">German Language</a></details><a href="#why">Why TASVIA</a><a href="/blog/">Blog</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
 <main id="main">
@@ -2548,6 +2563,16 @@ document.addEventListener("DOMContentLoaded",function(){
       <h2 class="sectionTitle">Give Your Child the Right Start</h2>
       <div class="underline" style="margin-left:0"></div>
       <p>Tell us a little about your child's learning needs. Our team can help you understand the right programme and next steps.</p>
+    </div>
+    <div class="admissionQuickStart" aria-label="Choose a programme to start an enquiry">
+      <div class="admissionQuickHeading"><span>START HERE</span><b>Choose the programme you’re interested in</b><small>Select a programme and we’ll pre-fill it in your enquiry.</small></div>
+      <div class="admissionQuickGrid">
+        <a class="admissionQuickCard" href="#admissionEnquiryForm" data-enquiry-program="Navodaya Entrance Coaching (JNVST)"><span class="admissionQuickIcon">✦</span><span><b>Navodaya Coaching</b><small>JNVST · Class 6 &amp; 9</small></span><i>→</i></a>
+        <a class="admissionQuickCard" href="#admissionEnquiryForm" data-enquiry-program="Sainik School Entrance Coaching (AISSEE)"><span class="admissionQuickIcon">★</span><span><b>Sainik School Coaching</b><small>AISSEE · Class 6 &amp; 9</small></span><i>→</i></a>
+        <a class="admissionQuickCard" href="#admissionEnquiryForm" data-enquiry-program="Regular Tuition (LKG–Intermediate)"><span class="admissionQuickIcon">✎</span><span><b>School Tuition</b><small>LKG to Intermediate</small></span><i>→</i></a>
+        <a class="admissionQuickCard" href="#admissionEnquiryForm" data-enquiry-program="Abacus Training"><span class="admissionQuickIcon">▦</span><span><b>Abacus Training</b><small>Build number confidence</small></span><i>→</i></a>
+      </div>
+      <div class="admissionTrialBanner"><span class="admissionTrialIcon">3</span><div><b>Try tuition before you decide</b><small>Ask us about the 3-day free trial for new tuition students.</small></div><a href="#admissionEnquiryForm" data-enquiry-program="Regular Tuition (LKG–Intermediate)" data-enquiry-trial="Yes – interested in the 3-day free tuition trial">Request a free trial →</a></div>
     </div>
     <div class="admissionJourney" aria-label="Admission process">
   <div class="admissionJourneyStep"><span>01</span><b>Send an enquiry</b><small>Share your child's class and programme.</small></div>
@@ -2785,3 +2810,18 @@ document.addEventListener("DOMContentLoaded",function(){
 
 
 
+<script id="tasvia-admission-quickstart-actions">
+(function(){
+ const root=document.getElementById('enquiry');
+ if(!root||root.dataset.quickStartReady==='true')return;
+ root.dataset.quickStartReady='true';
+ root.querySelectorAll('[data-enquiry-program]').forEach(link=>{
+  link.addEventListener('click',function(){
+   const program=document.getElementById('enquiryProgram');
+   const trial=document.getElementById('enquiryTrial');
+   if(program)program.value=this.getAttribute('data-enquiry-program')||'';
+   if(trial&&this.hasAttribute('data-enquiry-trial'))trial.value=this.getAttribute('data-enquiry-trial');
+  });
+ });
+})();
+</script>
