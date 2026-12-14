@@ -2865,17 +2865,3 @@ document.addEventListener("DOMContentLoaded",function(){
  });
 })();
 </script>
-
-
-/* TASVIA FIX: keep WhatsApp and Call actions floating on mobile */
-@media (max-width:650px){
-  .mobileActionBar{
-    display:flex!important;
-    position:fixed!important;
-    left:50%!important;
-    right:auto!important;
-    bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;
-    transform:translateX(-50%)!important;
-    width:min(calc(100% - 28px),520px)!important;
-    max-width:520px!important;
-    margin:0!important;
