@@ -37,6 +37,16 @@
   ],
   "redirects": [
     {
+      "source": "/admissions",
+      "destination": "/admissions/",
+      "permanent": true
+    },
+    {
+      "source": "/student-resources",
+      "destination": "/student-resources/",
+      "permanent": true
+    },
+    {
       "source": "/TASVIA_ACADEMY_FINAL_BOLD",
       "destination": "/",
       "permanent": true
