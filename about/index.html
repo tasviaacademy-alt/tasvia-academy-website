@@ -77,6 +77,33 @@ body{padding-bottom:0}
  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
 </style>
+<style id="tasvia-sitewide-interaction-polish">
+/* TASVIA Academy — consistent interaction, responsive and accessibility finish */
+:root{--tasvia-motion-ease:cubic-bezier(.2,.7,.25,1);--tasvia-motion-fast:160ms;--tasvia-motion-normal:240ms}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a,button,[role="button"],input,select,textarea{-webkit-tap-highlight-color:transparent}
+a,button,[role="button"],.btn,.cta,.navcta,.footerAction,.formSubmit{transition:color var(--tasvia-motion-fast) ease,background-color var(--tasvia-motion-fast) ease,border-color var(--tasvia-motion-fast) ease,box-shadow var(--tasvia-motion-normal) var(--tasvia-motion-ease),transform var(--tasvia-motion-fast) var(--tasvia-motion-ease)}
+:where(a,button,[role="button"],input,select,textarea,[tabindex]):focus-visible{outline:3px solid rgba(239,181,43,.82);outline-offset:3px}
+:where(.btn,.cta,.navcta,.footerAction,.formSubmit,button,[role="button"]):active{transform:translateY(1px) scale(.985)}
+:where(.card,.program,.valueCard,.contactCard,.admissionQuickCard,.resourceCard,.blogCard,.featureCard,.callout){transition:transform var(--tasvia-motion-normal) var(--tasvia-motion-ease),box-shadow var(--tasvia-motion-normal) var(--tasvia-motion-ease),border-color var(--tasvia-motion-normal) ease}
+:where(img,.heroImage,.introImg,.whyImg){max-width:100%;height:auto}
+@media(hover:hover) and (pointer:fine){
+ :where(.btn,.cta,.navcta,.footerAction,.formSubmit,button,[role="button"]):not(:disabled):hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(8,38,83,.14)}
+ :where(.card,.program,.valueCard,.contactCard,.admissionQuickCard,.resourceCard,.blogCard,.featureCard):hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(8,38,83,.09);border-color:rgba(177,124,8,.35)}
+ a:not(.btn):not(.cta):not(.navcta):not(.brand){text-underline-offset:3px}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:72px}
+ img,video,iframe{max-width:100%}
+ :where(button,.btn,.cta,.navcta,.footerAction){min-height:42px}
+ :where(input,select,textarea){max-width:100%;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
 </head><body>
 <header class="top"><div class="wrap nav"><a class="brand" href="/">TASVIA <small>ACADEMY · INSPIRE • LEARN • GROW • SUCCEED</small></a><nav class="links"><a href="/">Home</a><a href="/about/">About</a><a href="/admissions/">Admissions</a><a href="/faq/">FAQs</a><a href="/blog/">Learning Blog</a><a href="/#programs">Programmes</a></nav><a class="cta" href="/#enquiry">Enquire Now</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">ABOUT TASVIA ACADEMY · NIZAMABAD</div><h1>Learn Today.<br>Lead Tomorrow.</h1><p>TASVIA Academy supports learners through structured tuition, entrance-exam preparation and foundation-building activities in a focused, encouraging environment.</p><a class="btn" href="/#enquiry">Enquire About Admissions →</a></div></section><section class="section"><div class="wrap"><h2>Learning with purpose and confidence</h2><div class="grid"><article class="card"><h3>Our Purpose</h3><p>Help students build strong academic foundations, develop learning habits and approach challenges with confidence.</p></article><article class="card"><h3>Our Approach</h3><p>Concept clarity, guided practice, regular assessments and supportive attention to individual learning needs.</p></article><article class="card"><h3>Our Values</h3><p>Discipline, knowledge, confidence, curiosity and a positive connection between students, parents and educators.</p></article></div></div></section><section class="section"><div class="wrap"><h2>Programmes at TASVIA</h2><div class="grid"><article class="card"><h3>Navodaya Coaching</h3><p>Structured preparation for the Jawahar Navodaya Vidyalaya Selection Test (JNVST).</p><p><a href="/navodaya-coaching-nizamabad">Explore Navodaya →</a></p></article><article class="card"><h3>Sainik School Coaching</h3><p>Academic and reasoning preparation for the All India Sainik Schools Entrance Examination (AISSEE).</p><p><a href="/sainik-school-coaching-nizamabad">Explore Sainik →</a></p></article><article class="card"><h3>Tuition & Abacus</h3><p>Academic support from Class 1 to Intermediate and foundation-focused Abacus learning.</p><p><a href="/tuition-classes-nizamabad">Tuition</a> · <a href="/abacus-classes-nizamabad">Abacus</a></p></article><article class="card"><h3>German Language</h3><p>Beginner-friendly German language learning for students from Class 1 to Intermediate.</p><p><a href="/german-language-classes-nizamabad">Explore German →</a></p></article></div><div class="callout"><h2>Visit TASVIA Academy</h2><p>2nd Floor, Srinivasa Nilayam, Road No. 1, Gangasthan Phase 2, Nizamabad, Telangana 503003.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=TASVIA+Academy+Nizamabad" target="_blank" rel="noopener">Get Directions</a></div></div></section>
