@@ -2882,6 +2882,40 @@ body{padding-bottom:0}
   .heroAdmissionCard small{font-size:.59rem!important}
 }
 
+
+/* Replace outdated text embedded in the hero photo placard: LKG → Class 1 */
+.heroPhotoFrame::after{
+  content:"Class 1 – Intermediate";
+  position:absolute;
+  left:55.5%;
+  top:79.5%;
+  width:35%;
+  min-height:6.2%;
+  display:flex;
+  align-items:center;
+  padding:0 1.2%;
+  overflow:hidden;
+  white-space:nowrap;
+  background:#fff;
+  color:#172b4d;
+  font-family:"Inter",Arial,sans-serif;
+  font-size:clamp(10px,1.65vw,19px);
+  font-weight:750;
+  line-height:1.15;
+  z-index:3;
+  pointer-events:none;
+}
+@media(max-width:700px){
+  .heroPhotoFrame::after{
+    left:55.5%;
+    top:79.5%;
+    width:35%;
+    min-height:6.2%;
+    font-size:clamp(9px,2.15vw,13px);
+    padding:0 1%;
+  }
+}
+
 </style>
 
 </head><body>
