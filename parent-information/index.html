@@ -7,7 +7,34 @@
 <style>
 :root{--navy:#0A2147;--gold:#EFB52B;--ink:#172B4D;--muted:#5D6D86;--line:#E6EAF0;--pale:#F5F8FC}*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{text-decoration:none;color:var(--navy);font:800 1.45rem 'Playfair Display',serif;letter-spacing:.04em}.brand small{display:block;font:700 .62rem Inter,sans-serif;color:#9b720e;letter-spacing:.08em}.links{display:flex;gap:17px;flex-wrap:wrap;font-size:.82rem;font-weight:700}.links a{text-decoration:none}.links a:hover{color:#a57608}.cta,.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:800}.hero{background:linear-gradient(115deg,#fff 0%,#fff 55%,#edf4fb 55%);padding:64px 0}.eyebrow{font-size:.76rem;font-weight:800;letter-spacing:.16em;color:#9b720e;text-transform:uppercase}.hero h1{font:800 clamp(2.5rem,5vw,4.2rem)/1.05 'Playfair Display',serif;color:var(--navy);margin:12px 0}.hero p{max-width:760px;color:var(--muted);font-size:1.08rem}.section{padding:48px 0}.section h2{font:700 2rem 'Playfair Display',serif;color:var(--navy);margin:0 0 10px}.sub{color:var(--muted);max-width:780px;margin:0 0 24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:16px;padding:23px;background:#fff;box-shadow:0 8px 24px rgba(10,33,71,.05)}.card h3{font:700 1.22rem 'Playfair Display',serif;color:var(--navy);margin:0 0 8px}.card p{margin:0 0 12px;color:var(--muted)}.pill{display:inline-block;background:#fff2cc;color:#765400;padding:4px 10px;border-radius:99px;font-size:.7rem;font-weight:800;margin-bottom:12px}.notice{border-left:4px solid var(--gold);background:#fff9e9;padding:17px 19px;border-radius:9px;color:#594719}.list{padding-left:20px;color:var(--muted)}.list li{margin:9px 0}.linksGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.quick{display:block;border:1px solid var(--line);border-radius:13px;padding:17px;text-decoration:none;background:#fff}.quick b{display:block;color:var(--navy)}.quick span{font-size:.9rem;color:var(--muted)}.band{background:var(--navy);color:#fff;border-radius:18px;padding:30px}.band h2{color:#fff}.band p{color:#e5edf7}.band .btn{margin:5px 8px 0 0}footer{background:#071a38;color:#fff;padding:28px 0;margin-top:35px}footer a{color:#ffd46b;text-decoration:none}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.86rem}
 @media(max-width:760px){.nav{padding:12px 0;align-items:flex-start;flex-direction:column;gap:9px}.links{gap:12px;font-size:.76rem}.hero{padding:42px 0;background:linear-gradient(180deg,#fff 0%,#fff 75%,#edf4fb 75%)}.grid{grid-template-columns:1fr}.section{padding:35px 0}.hero h1{font-size:2.55rem}.linksGrid{grid-template-columns:1fr}}
-</style></head><body>
+</style><style id="tasvia-sitewide-interaction-polish">
+/* TASVIA Academy — consistent interaction, responsive and accessibility finish */
+:root{--tasvia-motion-ease:cubic-bezier(.2,.7,.25,1);--tasvia-motion-fast:160ms;--tasvia-motion-normal:240ms}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a,button,[role="button"],input,select,textarea{-webkit-tap-highlight-color:transparent}
+a,button,[role="button"],.btn,.cta,.navcta,.footerAction,.formSubmit{transition:color var(--tasvia-motion-fast) ease,background-color var(--tasvia-motion-fast) ease,border-color var(--tasvia-motion-fast) ease,box-shadow var(--tasvia-motion-normal) var(--tasvia-motion-ease),transform var(--tasvia-motion-fast) var(--tasvia-motion-ease)}
+:where(a,button,[role="button"],input,select,textarea,[tabindex]):focus-visible{outline:3px solid rgba(239,181,43,.82);outline-offset:3px}
+:where(.btn,.cta,.navcta,.footerAction,.formSubmit,button,[role="button"]):active{transform:translateY(1px) scale(.985)}
+:where(.card,.program,.valueCard,.contactCard,.admissionQuickCard,.resourceCard,.blogCard,.featureCard,.callout){transition:transform var(--tasvia-motion-normal) var(--tasvia-motion-ease),box-shadow var(--tasvia-motion-normal) var(--tasvia-motion-ease),border-color var(--tasvia-motion-normal) ease}
+:where(img,.heroImage,.introImg,.whyImg){max-width:100%;height:auto}
+@media(hover:hover) and (pointer:fine){
+ :where(.btn,.cta,.navcta,.footerAction,.formSubmit,button,[role="button"]):not(:disabled):hover{transform:translateY(-2px);box-shadow:0 9px 22px rgba(8,38,83,.14)}
+ :where(.card,.program,.valueCard,.contactCard,.admissionQuickCard,.resourceCard,.blogCard,.featureCard):hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(8,38,83,.09);border-color:rgba(177,124,8,.35)}
+ a:not(.btn):not(.cta):not(.navcta):not(.brand){text-underline-offset:3px}
+}
+@media(max-width:700px){
+ html{scroll-padding-top:72px}
+ img,video,iframe{max-width:100%}
+ :where(button,.btn,.cta,.navcta,.footerAction){min-height:42px}
+ :where(input,select,textarea){max-width:100%;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head><body>
 <header class="top"><div class="wrap nav"><a class="brand" href="/">TASVIA <small>ACADEMY · INSPIRE • LEARN • GROW • SUCCEED</small></a><nav class="links"><a href="/">Home</a><a href="/admissions/">Admissions</a><a href="/parent-information/">Parent Centre</a><a href="/student-resources/">Student Resources</a><a href="/student-achievements/">Achievements</a><a href="/faq/">FAQs</a></nav><a class="cta" href="/#enquiry">Contact Academy</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">PARENT & GUARDIAN SUPPORT</div><h1>Parent Information<br>Centre</h1><p>A convenient place for parents to find academy updates, examination information, useful reminders and links to student learning support.</p><a class="btn" href="#quick-links">Explore Parent Links ↓</a></div></section>
 <section class="section"><div class="wrap"><h2>Academy announcements</h2><p class="sub">Official updates will be published here when confirmed by the academy.</p><div class="notice"><strong>Important:</strong> Please check this page and the official TASVIA parent communication channel for the latest class schedules, holiday notices, test dates and admission updates. No unconfirmed dates or announcements are listed here.</div></div></section>
