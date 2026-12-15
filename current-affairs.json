@@ -1,103 +1,103 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "title": "Daily Current Affairs",
   "items": [
     {
-      "category": "International Trade",
-      "icon": "🌐",
-      "title": "India and Canada conclude CEPA negotiations",
-      "text": "India and Canada announced the successful conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA). Both countries will work towards signing the agreement in 2027 and have set a shared bilateral trade ambition of CAD 70 billion by 2030.",
-      "source": "Press Information Bureau, 13 Dec 2026",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=1&reg=48"
+      "category": "Science & Technology",
+      "icon": "🧲",
+      "title": "India's first commercial-scale rare-earth magnet plant inaugurated near Hyderabad",
+      "text": "A commercial-scale sintered Neodymium-Iron-Boron (NdFeB) rare-earth permanent magnet facility was inaugurated at IDA Bollaram near Hyderabad. The ₹250-crore facility has a planned capacity of 500 tonnes per year, with commercial sales scheduled to begin in January 2027.",
+      "source": "Press Information Bureau, Ministry of Heavy Industries, 15 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349783&lang=1&reg=3"
+    },
+    {
+      "category": "Health & Governance",
+      "icon": "💊",
+      "title": "India strengthens drug-quality testing and inspections",
+      "text": "The PIB backgrounder reported that States and Union Territories tested more than 1.41 lakh drug samples in 2025–26, compared with 84,874 in 2020–21. Risk-based inspections have covered more than 1,400 premises since December 2022.",
+      "source": "Press Information Bureau, 15 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349673&lang=1&reg=3"
+    },
+    {
+      "category": "International Relations",
+      "icon": "🌍",
+      "title": "Prime Minister addresses the G20 Leaders' Summit in Miami",
+      "text": "The Prime Minister addressed the opening plenary session of the G20 Leaders' Summit in Miami. The session theme was “Growth and Deregulation”.",
+      "source": "Press Information Bureau, Prime Minister's Office, 15 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349657&reg=3&lang=1"
+    },
+    {
+      "category": "Telangana",
+      "icon": "🗺️",
+      "title": "Central officials review land-record modernisation in Telangana",
+      "text": "Senior officials from the Department of Land Resources reviewed the Digital India Land Records Modernization Programme and the Re-Survey Programme in Telangana. The team also visited Yadadri Bhuvanagiri district to inspect field-level survey work.",
+      "source": "Press Information Bureau, Ministry of Rural Development, 15 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349715&lang=1&reg=3"
     },
     {
       "category": "Trade & Economy",
-      "icon": "📈",
-      "title": "Canada to remove tariffs on 97.77% of tariff lines under CEPA",
-      "text": "Under the proposed India–Canada CEPA, Canada will eliminate tariffs on 97.77% of its tariff lines, covering 99.64% of trade value. The agreement is intended to improve market access and strengthen supply chains.",
-      "source": "Press Information Bureau, 13 Dec 2026",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984&lang=1&reg=3"
-    },
-    {
-      "category": "Science & Technology",
-      "icon": "🚁",
-      "title": "National Military Drone Technology Hub launched at IIT Kanpur",
-      "text": "The Ministry of Defence announced an initial funding of ₹500 crore for the National Military Drone Technology Hub at IIT Kanpur. The hub will support indigenous drone and counter-drone research and development.",
-      "source": "Press Information Bureau, Ministry of Defence, 13 Dec 2026",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349045&lang=1&reg=3"
-    },
-    {
-      "category": "Environment",
-      "icon": "🌊",
-      "title": "Cabinet approves India's ratification of the BBNJ Agreement",
-      "text": "The Union Cabinet approved India's ratification of the Biodiversity Beyond National Jurisdiction (BBNJ) Agreement, also called the High Seas Treaty. It supports conservation and sustainable use of marine biodiversity in areas beyond national jurisdiction.",
-      "source": "Press Information Bureau, Ministry of Earth Sciences, 10 Dec 2026",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&lang=1&reg=3"
-    },
-    {
-      "category": "Health & Economy",
-      "icon": "🏥",
-      "title": "Household out-of-pocket share of health spending falls to 42.7%",
-      "text": "India's National Health Accounts 2023–24 report that out-of-pocket expenditure fell to 42.7% of total health expenditure, compared with 64.2% in 2013–14. The figures describe the share paid directly by households.",
-      "source": "Press Information Bureau, Ministry of Health & Family Welfare, 12 Dec 2026",
-      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348661&lang=1&reg=3"
+      "icon": "🤝",
+      "title": "India–United States Interim Bilateral Trade Agreement listed by PIB",
+      "text": "The Ministry of Commerce and Industry published an official release titled “India–United States Interim Bilateral Trade Agreement” on 15 December 2026. Read the government release for the agreement's details.",
+      "source": "Press Information Bureau, Ministry of Commerce & Industry, 15 Dec 2026",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&reg=3&lang=1"
     }
   ],
   "quiz": [
     {
-      "q": "India concluded CEPA negotiations with which country?",
+      "q": "Where was India's first commercial-scale rare-earth magnet plant inaugurated?",
       "a": 1,
       "o": [
-        "Australia",
-        "Canada",
-        "Japan",
-        "France"
+        "Chennai",
+        "Near Hyderabad",
+        "Pune",
+        "Jaipur"
       ],
-      "e": "India and Canada announced the conclusion of negotiations for their Comprehensive Economic Partnership Agreement on 13 December 2026."
+      "e": "The facility was inaugurated at IDA Bollaram near Hyderabad."
     },
     {
-      "q": "India and Canada aim to work towards signing the CEPA in which year?",
+      "q": "Which type of magnet is manufactured at the new Hyderabad facility?",
       "a": 2,
       "o": [
-        "2026",
-        "2028",
-        "2027",
-        "2030"
+        "Alnico",
+        "Ferrite",
+        "Neodymium-Iron-Boron (NdFeB)",
+        "Ceramic"
       ],
-      "e": "The two countries said they will work towards signing the CEPA in 2027."
+      "e": "The plant manufactures sintered Neodymium-Iron-Boron permanent magnets."
     },
     {
-      "q": "Where was the National Military Drone Technology Hub launched?",
+      "q": "How many drug samples were tested by States and UTs in 2025–26, according to the PIB backgrounder?",
       "a": 0,
       "o": [
-        "IIT Kanpur",
-        "IIT Madras",
-        "IIT Delhi",
-        "IIT Hyderabad"
+        "More than 1.41 lakh",
+        "84,874",
+        "50,000",
+        "2 lakh"
       ],
-      "e": "The National Military Drone Technology Hub was launched at IIT Kanpur with initial funding of ₹500 crore."
+      "e": "The backgrounder reported more than 1.41 lakh samples in 2025–26."
     },
     {
-      "q": "The BBNJ Agreement is also known by which name?",
+      "q": "Where was the G20 Leaders' Summit opening plenary session addressed by the Prime Minister?",
       "a": 3,
       "o": [
-        "Paris Agreement",
-        "Montreal Protocol",
-        "Ramsar Convention",
-        "High Seas Treaty"
+        "New Delhi",
+        "Tokyo",
+        "Paris",
+        "Miami"
       ],
-      "e": "BBNJ stands for Biodiversity Beyond National Jurisdiction and is also called the High Seas Treaty."
+      "e": "The Prime Minister addressed the opening plenary session in Miami."
     },
     {
-      "q": "What was India's out-of-pocket share of total health expenditure in 2023–24?",
+      "q": "Which Telangana district did the central land-records team visit for field inspection?",
       "a": 1,
       "o": [
-        "64.2%",
-        "42.7%",
-        "28.6%",
-        "51.0%"
+        "Nizamabad",
+        "Yadadri Bhuvanagiri",
+        "Warangal",
+        "Khammam"
       ],
-      "e": "The National Health Accounts 2023–24 reported that out-of-pocket expenditure was 42.7% of total health expenditure."
+      "e": "The team inspected survey and re-survey activities in Yadadri Bhuvanagiri district."
     }
   ]
 }
