@@ -2927,6 +2927,184 @@ img{height:auto}
 }
 </style>
 
+
+<style id="tasvia-interaction-motion-system">
+/* TASVIA INTERACTION SYSTEM — consistent controls, micro-interactions and motion */
+:root{
+ --tv-ease:cubic-bezier(.2,.75,.25,1);
+ --tv-fast:180ms;
+ --tv-mid:280ms;
+ --tv-lift:0 12px 28px rgba(10,33,71,.14);
+ --tv-focus:0 0 0 4px rgba(239,181,43,.24);
+}
+a,button,[role="button"],input,select,textarea,summary{
+ -webkit-tap-highlight-color:transparent;
+}
+a,button,[role="button"],summary,
+.program,.admissionQuickCard,.contactCard,.founderCard,.cofounderCard,
+.parentReviewViewer,.contactItem,.journeyGrid article,.heroMiniCards>div,
+.footerCol,.resourceDiscovery article{
+ transition:
+  color var(--tv-fast) var(--tv-ease),
+  background-color var(--tv-mid) var(--tv-ease),
+  border-color var(--tv-mid) var(--tv-ease),
+  box-shadow var(--tv-mid) var(--tv-ease),
+  transform var(--tv-mid) var(--tv-ease),
+  opacity var(--tv-fast) var(--tv-ease);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,.tf-close,
+button,[role="button"]){
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+ transform:translateZ(0);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,.tf-close,
+button,[role="button"]){
+ transition:transform var(--tv-fast) var(--tv-ease),
+ box-shadow var(--tv-mid) var(--tv-ease),
+ filter var(--tv-fast) var(--tv-ease),
+ background-color var(--tv-mid) var(--tv-ease),
+ border-color var(--tv-mid) var(--tv-ease),
+ color var(--tv-mid) var(--tv-ease);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp)::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ border-radius:inherit;
+ background:linear-gradient(115deg,transparent 0%,rgba(255,255,255,.24) 44%,transparent 70%);
+ transform:translateX(-130%);
+ transition:transform 650ms var(--tv-ease);
+ z-index:-1;
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp):hover::after{
+ transform:translateX(130%);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,.tf-close,
+button,[role="button"]):hover{
+ transform:translateY(-2px);
+ box-shadow:var(--tv-lift);
+ filter:saturate(1.06);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,.tf-close,
+button,[role="button"]):active{
+ transform:translateY(0) scale(.975);
+ box-shadow:0 3px 10px rgba(10,33,71,.12);
+}
+:where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,.tf-close,
+button,[role="button"]):focus-visible{
+ outline:3px solid var(--gold,#EFB52B);
+ outline-offset:3px;
+ box-shadow:var(--tv-focus);
+}
+.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+.footerAction,.footerWhatsApp{will-change:transform}
+.btnGold:hover,.navcta:hover,.formSubmit:hover{filter:brightness(1.035) saturate(1.08)}
+.btnNavy:hover,.staffNav:hover,.parentLoginBtn:hover{filter:brightness(1.18)}
+/* Navigation links get a clear animated underline without changing layout. */
+.links a,.footerLinks a,.navDropdownMenu a{
+ text-decoration:none;
+ text-underline-offset:5px;
+ transition:color var(--tv-fast) ease,opacity var(--tv-fast) ease;
+}
+.links a:not(.navcta)::after,.footerLinks a::after{
+ content:"";
+ display:block;
+ height:2px;
+ width:100%;
+ background:var(--gold,#EFB52B);
+ transform:scaleX(0);
+ transform-origin:left;
+ transition:transform var(--tv-mid) var(--tv-ease);
+}
+.links a:not(.navcta):hover::after,.footerLinks a:hover::after{transform:scaleX(1)}
+/* Cards and image elements respond consistently to hover and keyboard focus. */
+:where(.program,.admissionQuickCard,.contactCard,.founderCard,.cofounderCard,
+.journeyGrid article,.heroMiniCards>div,.contactItem):hover{
+ transform:translateY(-4px);
+ box-shadow:0 18px 42px rgba(10,33,71,.12);
+}
+:where(.program,.admissionQuickCard,.contactCard,.founderCard,.cofounderCard,
+.journeyGrid article,.heroMiniCards>div,.contactItem):focus-visible{
+ outline:3px solid rgba(239,181,43,.8);
+ outline-offset:4px;
+}
+.program img,.programImg,.heroPhotoFrame img,.founderCard img,.cofounderCard img{
+ transition:transform 600ms var(--tv-ease),filter 600ms var(--tv-ease);
+}
+.program:hover img,.founderCard:hover img,.cofounderCard:hover img{
+ transform:scale(1.035);
+ filter:saturate(1.06);
+}
+/* Form controls: calm focus transition, readable placeholder and accessible states. */
+.admissionForm input,.admissionForm select,.admissionForm textarea,
+.formField input,.formField select,.formField textarea,
+input,select,textarea{
+ transition:border-color var(--tv-fast) ease,box-shadow var(--tv-fast) ease,background-color var(--tv-fast) ease;
+}
+.admissionForm input:focus,.admissionForm select:focus,.admissionForm textarea:focus,
+.formField input:focus,.formField select:focus,.formField textarea:focus,
+input:focus-visible,select:focus-visible,textarea:focus-visible{
+ outline:none;
+ border-color:var(--gold,#EFB52B)!important;
+ box-shadow:0 0 0 4px rgba(239,181,43,.18)!important;
+}
+input::placeholder,textarea::placeholder{transition:opacity var(--tv-fast) ease}
+input:focus::placeholder,textarea:focus::placeholder{opacity:.55}
+/* Review controls and carousel dots have a tactile response. */
+.parentReviewArrow:hover{transform:translateY(-2px) scale(1.04)}
+.parentReviewArrow:active{transform:scale(.94)}
+button[data-review-dot]{transition:transform var(--tv-fast) ease,background var(--tv-fast) ease,box-shadow var(--tv-fast) ease}
+button[data-review-dot]:hover{transform:scale(1.22)}
+button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
+/* Floating contact actions receive a gentle attention pulse, not a distracting loop. */
+.mobileActionBar,.footerContactActions{filter:drop-shadow(0 8px 18px rgba(10,33,71,.12))}
+.mobileActionBar a:active,.footerContactActions a:active{transform:scale(.96)}
+/* Small, one-time entrance motion on major page regions; content remains visible without JS. */
+@keyframes tasviaSoftRise{
+ from{opacity:.0;transform:translateY(14px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.heroCopy,.heroVisual{animation:tasviaSoftRise 700ms var(--tv-ease) both}
+.heroVisual{animation-delay:100ms}
+.sectionTitle{animation:tasviaSoftRise 650ms var(--tv-ease) both}
+@media(max-width:700px){
+ :where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+ .footerAction,.footerWhatsApp){min-height:44px}
+ :where(.program,.admissionQuickCard,.contactCard,.founderCard,.cofounderCard,
+ .journeyGrid article,.heroMiniCards>div,.contactItem):hover{transform:none}
+ .heroCopy,.heroVisual,.sectionTitle{animation-duration:450ms}
+}
+@media(hover:none){
+ :where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+ .footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle):hover{
+  transform:none;box-shadow:none;filter:none
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{
+  animation-duration:.01ms!important;
+  animation-iteration-count:1!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+ :where(.btn,.navcta,.staffNav,.parentLoginBtn,.formSubmit,.mobileActionBar a,
+ .footerAction,.footerWhatsApp,.parentReviewArrow,.mobileNavToggle,
+ .program,.admissionQuickCard,.contactCard,.founderCard,.cofounderCard):hover{
+  transform:none!important;
+ }
+}
+</style>
+
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#founder">Founder</a><details class="navDropdown"><summary>Programmes <span aria-hidden="true">⌄</span></summary><div class="navDropdownMenu"><a href="#programs">All Programmes</a><a href="/tuition-classes-nizamabad">Tuition Classes</a><a href="/abacus-classes-nizamabad">Foundation &amp; Abacus</a><a href="/navodaya-coaching-nizamabad">Navodaya Coaching</a><a href="/sainik-school-coaching-nizamabad">Sainik School Coaching</a><a href="/german-language-classes-nizamabad">German Language</a></div></details><a href="#why">Why TASVIA</a><a href="/blog/">Blog</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><details class="mobileNavGroup"><summary>Explore TASVIA</summary><a href="/about/">About TASVIA</a><a href="/admissions/">Admissions</a><a href="/faq/">FAQs</a><a href="#programs">All Programmes</a><a href="/tuition-classes-nizamabad">Tuition Classes</a><a href="/abacus-classes-nizamabad">Foundation &amp; Abacus</a><a href="/navodaya-coaching-nizamabad">Navodaya Coaching</a><a href="/sainik-school-coaching-nizamabad">Sainik School Coaching</a><a href="/german-language-classes-nizamabad">German Language</a></details><a href="#why">Why TASVIA</a><a href="/blog/">Blog</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
 <main id="main">
