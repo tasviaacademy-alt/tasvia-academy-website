@@ -3251,7 +3251,7 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
         <button type="button" data-review-dot="3" aria-label="Show review 4"></button>
         <button type="button" data-review-dot="4" aria-label="Show review 5"></button>
       </div>
-      <div class="parentReviewFooter"><span>Google listing · 4.9 rating · 23 reviews</span><a href="https://www.google.com/maps/place/Tasvia+Academy/@18.6959084,78.1267215,1017m/data=!3m1!1e3!4m8!3m7!1s0x3bcdc5abca560989:0x4acc4d58ec6334df!8m2!3d18.6959084!4d78.1267215!9m1!1b1!16s%2Fg%2F11zf5ng75q?entry=ttu&amp;g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Read all reviews on Google ↗</a></div>
+      <div class="parentReviewFooter"><span>Google listing · <span id="tasviaGoogleRating">4.9</span> rating · <span id="tasviaGoogleReviewCount" aria-live="polite">24</span> reviews</span><a href="https://www.google.com/maps/place/Tasvia+Academy/@18.6959084,78.1267215,1017m/data=!3m1!1e3!4m8!3m7!1s0x3bcdc5abca560989:0x4acc4d58ec6334df!8m2!3d18.6959084!4d78.1267215!9m1!1b1!16s%2Fg%2F11zf5ng75q?entry=ttu&amp;g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Read all reviews on Google ↗</a></div>
     </div>
     <p class="parentReviewDisclaimer">Short excerpts are shown for convenience. Reviewer names and dates are not displayed here; open Google to view the original reviews and full context.</p>
   </div>
@@ -3442,5 +3442,38 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
    if(trial&&this.hasAttribute('data-enquiry-trial'))trial.value=this.getAttribute('data-enquiry-trial');
   });
  });
+})();
+</script>
+
+<script id="tasvia-google-review-count-live">
+(function(){
+  const countEl=document.getElementById('tasviaGoogleReviewCount');
+  const ratingEl=document.getElementById('tasviaGoogleRating');
+  if(!countEl)return;
+  const fallbackCount='24';
+  async function refreshGoogleReviewStats(){
+    try{
+      const response=await fetch('/api/google-rating',{headers:{'Accept':'application/json'},cache:'no-store'});
+      if(!response.ok)throw new Error('Google review stats unavailable');
+      const data=await response.json();
+      if(Number.isFinite(data.userRatingCount)&&data.userRatingCount>=0){
+        countEl.textContent=String(data.userRatingCount);
+      }else{
+        countEl.textContent=fallbackCount;
+      }
+      if(typeof data.rating==='number'&&Number.isFinite(data.rating)){
+        ratingEl.textContent=data.rating.toFixed(1);
+      }
+    }catch(error){
+      countEl.textContent=fallbackCount;
+    }
+  }
+  refreshGoogleReviewStats();
+  window.setInterval(function(){
+    if(!document.hidden)refreshGoogleReviewStats();
+  },15*60*1000);
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden)refreshGoogleReviewStats();
+  });
 })();
 </script>
