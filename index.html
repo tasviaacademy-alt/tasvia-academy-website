@@ -3709,6 +3709,56 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
   transform:translateY(-1.8%) scale(1.04)!important;
  }
 }
+
+/* PREMIUM NAVIGATION HEADER — TASVIA navy and gold identity */
+.topbar{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  background:linear-gradient(112deg,#071d3d 0%,#0b2d59 58%,#102f5c 100%)!important;
+  border-bottom:3px solid #d9a928!important;
+  box-shadow:0 9px 28px rgba(5,25,55,.2)!important;
+}
+.topbar:before{
+  content:""!important;
+  position:absolute!important;
+  z-index:-1!important;
+  width:340px!important;height:180px!important;
+  right:-110px!important;top:-125px!important;
+  border:1px solid rgba(242,190,64,.24)!important;
+  border-radius:50%!important;
+  box-shadow:0 0 0 18px rgba(242,190,64,.035),0 0 0 38px rgba(242,190,64,.025)!important;
+  pointer-events:none!important;
+}
+.topbar .nav{position:relative!important;z-index:1!important;min-height:86px!important}
+.topbar .brand{gap:11px!important}
+.topbar .brand img{border:2px solid rgba(241,190,61,.8)!important;box-shadow:0 0 0 4px rgba(241,190,61,.12),0 6px 16px rgba(0,0,0,.2)!important}
+.topbar .brand strong,.topbar .brand em{color:#fff!important}
+.topbar .brand small{color:#f4c85d!important}
+.topbar .links a,.topbar .links a.staffNav{color:#f7f8fc!important;font-weight:650!important;transition:color .2s ease,background .2s ease!important}
+.topbar .links a:hover,.topbar .links a.is-active{color:#ffd15c!important}
+.topbar .links a:after{background:#f2bd3f!important}
+.topbar .navcta{
+  color:#082653!important;
+  background:linear-gradient(135deg,#ffe18a,#eab52e)!important;
+  border:1px solid rgba(255,232,157,.8)!important;
+  box-shadow:0 7px 18px rgba(0,0,0,.2)!important;
+}
+.topbar .navcta:hover{box-shadow:0 10px 24px rgba(0,0,0,.26)!important}
+.topbar .mobileNavToggle{border-color:rgba(255,255,255,.35)!important;background:rgba(255,255,255,.1)!important}
+.topbar .mobileNavToggle span{background:#fff!important}
+@media(max-width:950px){
+ .topbar .nav{min-height:76px!important}
+ .topbar .links{background:#0b2d59!important;border:1px solid rgba(242,190,64,.25)!important;border-radius:0 0 16px 16px!important;box-shadow:0 12px 24px rgba(5,25,55,.18)!important}
+ .topbar .links a{color:#fff!important}
+}
+@media(max-width:650px){
+ .topbar .nav{min-height:70px!important}
+ .topbar .brand small{color:#f4c85d!important}
+ .topbar .navcta{color:#082653!important}
+ .topbar .mobileNavPanel{background:#0b2d59!important;border:1px solid rgba(242,190,64,.3)!important;box-shadow:0 14px 30px rgba(5,25,55,.24)!important}
+ .topbar .mobileNavPanel a{color:#fff!important}
+}
 </style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="/blog/">Blog</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
