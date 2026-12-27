@@ -3872,6 +3872,75 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
   font-size:1.55rem!important;
  }
 }
+
+/* NAVIGATION LINKS AS PREMIUM, CONSISTENT BUTTONS */
+@media(min-width:951px){
+ .topbar .nav{gap:clamp(14px,1.6vw,24px)!important}
+ .topbar .links{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:clamp(6px,.7vw,11px)!important;
+  flex-wrap:nowrap!important;
+ }
+ .topbar .links a,
+ .topbar .links a.staffNav{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:44px!important;
+  padding:0 clamp(11px,1.1vw,17px)!important;
+  border:1px solid rgba(255,255,255,.32)!important;
+  border-radius:999px!important;
+  background:rgba(255,255,255,.075)!important;
+  color:#fff!important;
+  font-size:clamp(.78rem,.88vw,.92rem)!important;
+  font-weight:700!important;
+  line-height:1!important;
+  white-space:nowrap!important;
+  text-decoration:none!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease,color .2s ease!important;
+ }
+ .topbar .links a:after{display:none!important}
+ .topbar .links a:hover,
+ .topbar .links a:focus-visible{
+  background:rgba(239,181,43,.18)!important;
+  border-color:#efb52b!important;
+  color:#ffd36a!important;
+  transform:translateY(-1px)!important;
+ }
+ .topbar .links a[aria-current="page"],
+ .topbar .links a.is-active,
+ .topbar .links a:first-child{
+  background:linear-gradient(135deg,#ffe18a,#eab52e)!important;
+  border-color:#ffe18a!important;
+  color:#082653!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.18)!important;
+ }
+ .topbar .navcta{flex:0 0 auto!important;min-height:48px!important;padding:0 20px!important;white-space:nowrap!important}
+}
+@media(max-width:950px){
+ .topbar .mobileNavPanel a{
+  display:flex!important;
+  align-items:center!important;
+  min-height:48px!important;
+  margin:5px 10px!important;
+  padding:0 16px!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+  border-radius:12px!important;
+  background:rgba(255,255,255,.07)!important;
+  color:#fff!important;
+  font-weight:700!important;
+  text-decoration:none!important;
+ }
+ .topbar .mobileNavPanel a:hover,
+ .topbar .mobileNavPanel a:focus-visible{
+  border-color:#efb52b!important;
+  background:rgba(239,181,43,.18)!important;
+  color:#ffd36a!important;
+ }
+}
 </style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="/blog/">Blog</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
