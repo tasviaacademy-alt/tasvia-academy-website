@@ -2315,6 +2315,20 @@ footer:before{content:"";position:absolute;right:-150px;top:-210px;width:420px;h
 .heroStudentFrame .heroStudentImage{position:relative!important;inset:auto!important;display:block!important;width:110%!important;height:110%!important;max-width:none!important;max-height:none!important;flex:0 0 110%!important;object-fit:contain!important;object-position:center center!important;transform:scale(1.04)!important;transform-origin:center center!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
 @media(max-width:950px){.heroShell{grid-template-columns:1fr!important;gap:22px!important;padding-block:30px!important;}.heroCopy{max-width:760px;margin:0 auto!important;}.heroVisual{width:100%!important;max-width:760px!important;min-height:0!important;padding:0!important;margin:0 auto!important;}.heroStudentFrame{max-width:100%!important;margin:0 auto!important;aspect-ratio:1.12/1!important;}}
 @media(max-width:650px){.heroShell{padding-block:22px!important;gap:16px!important;}.heroCopy{padding:0 16px!important;}.heroStudentFrame{aspect-ratio:1/1.05!important;border-radius:18px!important;}.heroStudentFrame .heroStudentImage{width:108%!important;height:108%!important;flex-basis:108%!important;transform:scale(1.02)!important;}}
+/* TASVIA premium hero motion — subtle, accessible and non-distracting */
+@keyframes tasviaHeroRise{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+@keyframes tasviaPhotoReveal{from{opacity:0;transform:translate3d(0,24px,0) scale(.975)}to{opacity:1;transform:translate3d(0,0,0) scale(1)}}
+@keyframes tasviaBadgeGlow{0%,100%{box-shadow:0 10px 28px rgba(10,33,71,.16)}50%{box-shadow:0 14px 34px rgba(239,181,43,.28)}}
+.heroCopy .admissionPill{animation:tasviaHeroRise .65s cubic-bezier(.2,.7,.2,1) both}
+.heroCopy h1{animation:tasviaHeroRise .8s .08s cubic-bezier(.2,.7,.2,1) both}
+.heroCopy .heroSub,.heroCopy .heroLead{animation:tasviaHeroRise .75s .18s cubic-bezier(.2,.7,.2,1) both}
+.heroCopy #heroFacultyExperience{animation:tasviaHeroRise .8s .28s cubic-bezier(.2,.7,.2,1) both}
+.heroVisual .heroStudentFrame{animation:tasviaPhotoReveal 1s .12s cubic-bezier(.16,1,.3,1) both}
+#heroFacultyExperience{animation:tasviaHeroRise .8s .28s cubic-bezier(.2,.7,.2,1) both}
+#heroFacultyExperience>div:first-child{animation:tasviaBadgeGlow 3.8s 1.2s ease-in-out infinite}
+.heroVisual .heroStudentFrame{transition:box-shadow .5s ease,transform .5s cubic-bezier(.16,1,.3,1)}
+@media(hover:hover){.heroVisual:hover .heroStudentFrame{transform:translateY(-4px);box-shadow:0 24px 48px rgba(10,33,71,.18)!important}}
+@media(prefers-reduced-motion:reduce){.heroCopy .admissionPill,.heroCopy h1,.heroCopy .heroSub,.heroCopy .heroLead,.heroCopy #heroFacultyExperience,.heroVisual .heroStudentFrame,#heroFacultyExperience>div:first-child{animation:none!important;transition:none!important}}
 </style>
 
 
