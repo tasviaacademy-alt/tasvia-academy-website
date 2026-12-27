@@ -3759,6 +3759,44 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
  .topbar .mobileNavPanel{background:#0b2d59!important;border:1px solid rgba(242,190,64,.3)!important;box-shadow:0 14px 30px rgba(5,25,55,.24)!important}
  .topbar .mobileNavPanel a{color:#fff!important}
 }
+
+/* MOBILE MENU FIX — allow dropdown to escape the styled header */
+@media(max-width:950px){
+ .topbar{
+  overflow:visible!important;
+  z-index:10000!important;
+ }
+ .topbar .nav{
+  position:relative!important;
+  z-index:10001!important;
+  overflow:visible!important;
+ }
+ .topbar .mobileNav{
+  position:relative!important;
+  z-index:10003!important;
+  overflow:visible!important;
+ }
+ .topbar .mobileNavToggle{
+  position:relative!important;
+  z-index:10005!important;
+  cursor:pointer!important;
+  touch-action:manipulation!important;
+  pointer-events:auto!important;
+ }
+ .topbar .mobileNavPanel{
+  position:absolute!important;
+  z-index:10010!important;
+  pointer-events:auto!important;
+  visibility:visible;
+ }
+ .topbar .mobileNavPanel[hidden]{display:none!important}
+ .topbar .mobileNavPanel:not([hidden]){
+  display:grid!important;
+  visibility:visible!important;
+  opacity:1!important;
+  pointer-events:auto!important;
+ }
+}
 </style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="/blog/">Blog</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
