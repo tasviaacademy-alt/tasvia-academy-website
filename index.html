@@ -2381,6 +2381,117 @@ footer:before{content:"";position:absolute;right:-150px;top:-210px;width:420px;h
 .heroPromise h2 em{color:#f6c64d;font-style:normal}
 .heroPromise p{max-width:780px;margin:12px auto 0;color:rgba(255,255,255,.88);font-size:clamp(.9rem,1.25vw,1.05rem);line-height:1.65}
 @media(max-width:650px){.heroPromise{padding:27px 20px}.heroPromise p{line-height:1.55}}
+
+/* TASVIA COMPLETE HOMEPAGE ALIGNMENT SYSTEM — layout-only refinement */
+:root{--tasvia-content:1200px;--tasvia-gutter:clamp(18px,3vw,32px);--tasvia-section-space:clamp(52px,6vw,82px)}
+html{scroll-padding-top:100px}
+body{min-width:320px}
+.wrap,.heroShell,.footerMain,.footerBottom{width:min(var(--tasvia-content),calc(100% - 2*var(--tasvia-gutter)))!important;margin-left:auto!important;margin-right:auto!important}
+.section{padding-block:var(--tasvia-section-space)!important}
+.section>.wrap{min-width:0}
+.sectionTitle{max-width:850px;margin:0 auto 12px!important;line-height:1.14!important;text-wrap:balance}
+.section .eyebrow{margin-bottom:10px}
+.section .lead{max-width:760px;margin:0 auto!important;line-height:1.65}
+.underline{margin:14px auto 20px!important}
+.introGrid,.why,.parentGrid,.contact,.parentCommercial,.admissionGrid{align-items:center!important;gap:clamp(24px,4vw,52px)!important}
+.introGrid>*,.why>*,.parentGrid>*,.contact>*,.parentCommercial>*,.admissionGrid>*{min-width:0}
+.introGrid h2,.why h2{line-height:1.14!important;text-wrap:balance}
+.introImg,.whyImg{display:block;width:100%;max-width:100%;object-fit:cover;object-position:center;border-radius:20px}
+.stats{align-items:stretch;gap:14px!important}
+.stat{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:104px}
+.programs{align-items:stretch!important;gap:clamp(14px,1.8vw,22px)!important}
+.program{height:100%;min-width:0;display:flex;flex-direction:column}
+.programImg{display:block;width:100%;height:clamp(150px,16vw,190px);object-fit:cover;object-position:center}
+.programBody{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:clamp(16px,2vw,22px)!important}
+.programBody h3{min-height:2.3em;line-height:1.18!important}
+.programBody p{flex:1;line-height:1.6}
+.programBody .learn{margin-top:auto;padding-top:8px}
+.scoreGrid{align-items:stretch}
+.scoreGrid>div{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:125px}
+.parentFeatureGrid{align-items:stretch;gap:12px!important}
+.parentFeature{height:100%;min-width:0}
+.parentCommercialVisual{min-width:0;width:100%}
+.admissionIntro{max-width:850px;margin:0 auto 26px}
+.admissionQuickStart,.admissionJourney,.admissionGrid{width:100%;max-width:1100px;margin-left:auto!important;margin-right:auto!important}
+.admissionQuickGrid{align-items:stretch;gap:12px!important}
+.admissionQuickCard{height:100%;min-width:0}
+.admissionJourney{align-items:stretch}
+.admissionJourneyStep{height:100%;min-width:0}
+.admissionGrid{align-items:start!important}
+.admissionForm,.admissionAside{min-width:0;width:100%}
+.formFields{align-items:start}
+.formField,.formFieldFull{min-width:0}
+.formField input,.formField select,.formField textarea{width:100%;max-width:100%;min-width:0}
+.parentReviewsHeading{max-width:820px;margin:0 auto 24px;text-align:center}
+.parentReviewViewer{width:min(100%,900px);margin:0 auto}
+.parentReviewSlide{min-width:0}
+.parentReviewQuote{line-height:1.75}
+.parentReviewControls{align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}
+.parentGuideBox{width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(10,33,71,.05)}
+.parentGuideBox>div{flex:1;min-width:0}
+.parentGuideBox h3{line-height:1.25!important}
+.parentGuideBox p{line-height:1.6}
+.resourceDiscovery .wrap{width:min(var(--tasvia-content),calc(100% - 2*var(--tasvia-gutter)))!important;padding-inline:0!important}
+.resourceDiscovery a{display:flex;align-items:center;min-height:72px;line-height:1.4;transition:transform .2s ease,box-shadow .2s ease}
+.resourceDiscovery a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(10,33,71,.08)}
+.contact{align-items:stretch!important}
+.contactCard{height:100%;min-width:0;padding:clamp(20px,3vw,32px)!important}
+.contactItem{overflow-wrap:anywhere;line-height:1.6}
+.map{display:block;width:100%;height:100%;min-height:320px}
+.ctaBand{width:min(var(--tasvia-content),calc(100% - 2*var(--tasvia-gutter)));margin:0 auto var(--tasvia-section-space)!important;align-items:center}
+.footerMain{grid-template-columns:1.1fr .85fr 1.15fr 1.1fr!important;gap:0!important;padding:48px 0 34px!important}
+.footerCol{min-width:0;padding-inline:clamp(14px,2vw,26px)!important}
+.footerCol:first-child{padding-left:0!important}
+.footerCol:last-child{padding-right:0!important}
+.footerCol p,.footerContact a,.footerContact>span{overflow-wrap:anywhere}
+.footerBottom{max-width:var(--tasvia-content);padding:18px 0 22px!important;align-items:center}
+.inquireBar{padding:14px var(--tasvia-gutter)!important}
+.heroPromiseInner{max-width:900px}
+.heroImageNote{box-sizing:border-box}
+button,a,input,select,textarea{font:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(239,181,43,.75);outline-offset:3px}
+@media(max-width:1000px){
+ .footerMain{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:30px!important}
+ .footerCol:nth-child(3){border-left:0;padding-left:0!important}
+ .footerCol:nth-child(2){border-left:1px solid rgba(255,255,255,.2)}
+ .footerCol:nth-child(4){border-left:1px solid rgba(255,255,255,.2)}
+ .parentCommercial,.admissionGrid{grid-template-columns:minmax(0,1fr)!important}
+ .parentCommercialVisual{max-width:620px;margin:0 auto}
+ .map{min-height:300px;height:320px}
+}
+@media(max-width:700px){
+ :root{--tasvia-gutter:18px;--tasvia-section-space:48px}
+ .sectionTitle{font-size:clamp(1.75rem,7vw,2.35rem)!important}
+ .introGrid,.why,.parentGrid,.contact{grid-template-columns:minmax(0,1fr)!important;gap:22px!important}
+ .introImg,.whyImg{height:clamp(210px,62vw,300px)!important}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .programs{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .programImg{height:clamp(115px,34vw,165px)!important}
+ .programBody{padding:13px!important}
+ .programBody h3{font-size:1.05rem!important;min-height:0}
+ .programBody p{font-size:.82rem!important}
+ .scoreGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .parentFeatureGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .admissionQuickGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .admissionJourney{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .parentGuideBox{align-items:flex-start;flex-direction:column;padding:18px!important;gap:12px}
+ .parentGuideBox .btn{align-self:flex-start}
+ .parentReviewViewer{padding:0!important}
+ .contactCard{padding:20px!important}
+ .footerMain{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:24px!important;padding:34px 0 20px!important}
+ .footerCol,.footerCol:first-child,.footerCol:last-child,.footerCol:nth-child(2),.footerCol:nth-child(3),.footerCol:nth-child(4){border:0!important;border-bottom:1px solid rgba(255,255,255,.18)!important;padding:0 0 22px!important;margin:0!important}
+ .footerCol:last-child{border-bottom:0!important;padding-bottom:0!important}
+ .footerBottom{display:flex!important;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:16px 0 22px!important}
+ .ctaBand{display:flex;flex-direction:column;align-items:flex-start;padding:22px!important}
+ .resourceDiscovery a{min-height:60px;padding:14px!important}
+}
+@media(max-width:420px){
+ .programs{grid-template-columns:minmax(0,1fr)!important}
+ .programImg{height:185px!important}
+ .heroShell{width:calc(100% - 32px)!important}
+ .parentFeatureGrid,.admissionQuickGrid,.admissionJourney{grid-template-columns:minmax(0,1fr)!important}
+ .stats{gap:10px!important}
+}
 </style>
 
 
