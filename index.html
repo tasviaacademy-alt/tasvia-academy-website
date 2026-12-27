@@ -3560,6 +3560,115 @@ button[data-review-dot].is-active{box-shadow:0 0 0 4px rgba(239,181,43,.17)}
  .heroCopy .heroTrust > span{justify-content:flex-start!important;padding:2px 8px!important}
  .heroCopy .heroTrust > span + span{border-left:0!important}
 }
+
+/* HOMEPAGE HERO TYPOGRAPHY & TEXT-EDGE ALIGNMENT */
+.hero .heroShell{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  align-items:center!important;
+  column-gap:clamp(34px,4vw,64px)!important;
+}
+.hero .heroCopy{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  min-width:0!important;
+  width:100%!important;
+  text-align:left!important;
+}
+.hero .heroCopy > :not(.heroTrust){max-width:100%}
+.hero .admissionPill{align-self:flex-start!important;margin:0 0 22px!important}
+.hero .heroCopy h1{
+  width:100%!important;
+  margin:0 0 18px!important;
+  text-align:left!important;
+  line-height:.99!important;
+  letter-spacing:-.035em!important;
+}
+.hero .heroCopy h1 .heroHeadlineSecond{display:inline-block;line-height:1.02!important}
+.hero .heroSub{
+  width:100%!important;
+  margin:0 0 14px!important;
+  text-align:left!important;
+  line-height:1.28!important;
+  letter-spacing:-.015em!important;
+}
+.hero .heroLead{
+  width:100%!important;
+  max-width:58ch!important;
+  margin:0 0 18px!important;
+  text-align:left!important;
+  line-height:1.58!important;
+}
+#heroFacultyExperience{
+  width:100%!important;
+  max-width:620px!important;
+  margin:0 0 16px!important;
+  box-sizing:border-box!important;
+  align-self:stretch!important;
+}
+.hero .heroCopy > .eyebrow{width:100%;margin:0 0 10px!important;text-align:left!important}
+.hero .heroMiniCards{
+  display:grid!important;
+  width:100%!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:12px!important;
+  margin:0 0 16px!important;
+}
+.hero .heroMiniCards>div{
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  align-items:flex-start!important;
+  min-width:0!important;
+  min-height:88px!important;
+  padding:14px!important;
+  text-align:left!important;
+  box-sizing:border-box!important;
+}
+.hero .heroMiniCards strong{display:block!important;line-height:1.25!important;margin:0 0 5px!important}
+.hero .heroMiniCards span{display:block!important;line-height:1.35!important;margin:0!important}
+.hero .heroBtns{
+  display:flex!important;
+  width:100%!important;
+  flex-wrap:wrap!important;
+  justify-content:flex-start!important;
+  align-items:stretch!important;
+  gap:12px!important;
+  margin:0 0 14px!important;
+}
+.hero .heroBtns>.btn{min-height:50px!important;justify-content:center!important}
+.hero .heroTrust{align-self:stretch!important;max-width:650px!important;margin:0!important}
+.hero .heroVisual{min-width:0!important;width:100%!important}
+.hero .heroImageNote{width:100%!important;box-sizing:border-box!important}
+.hero .heroImageNote>div{min-width:0!important;text-align:left!important}
+.hero .heroImageNote strong,.hero .heroImageNote p{display:block!important;margin-left:0!important;text-align:left!important;line-height:1.5!important}
+@media(max-width:950px){
+ .hero .heroShell{grid-template-columns:minmax(0,1fr)!important;row-gap:28px!important}
+ .hero .heroCopy{max-width:760px!important;margin-inline:auto!important}
+ .hero .heroVisual{max-width:760px!important;margin-inline:auto!important}
+}
+@media(max-width:650px){
+ .hero .heroCopy{padding:0 16px!important}
+ .hero .admissionPill{margin-bottom:16px!important}
+ .hero .heroCopy h1{margin-bottom:14px!important;line-height:1.02!important}
+ .hero .heroSub{margin-bottom:10px!important;line-height:1.35!important}
+ .hero .heroLead{margin-bottom:14px!important;line-height:1.55!important}
+ #heroFacultyExperience{margin:0 0 14px!important;padding:12px 13px!important;gap:10px!important}
+ #heroFacultyExperience strong{font-size:.9rem!important;line-height:1.25!important}
+ #heroFacultyExperience span{font-size:.78rem!important;line-height:1.35!important}
+ .hero .heroCopy>.eyebrow{margin-bottom:8px!important}
+ .hero .heroMiniCards{gap:7px!important;margin-bottom:14px!important}
+ .hero .heroMiniCards>div{min-height:76px!important;padding:9px 7px!important}
+ .hero .heroMiniCards strong{font-size:.72rem!important;line-height:1.25!important}
+ .hero .heroMiniCards span{font-size:.62rem!important;line-height:1.3!important}
+ .hero .heroBtns{gap:9px!important;margin-bottom:12px!important}
+ .hero .heroBtns>.btn{min-height:48px!important;padding:0 8px!important;font-size:.76rem!important}
+ .hero .heroTrust{margin:0!important}
+ .hero .heroVisual{padding-inline:16px!important}
+}
 </style>
 </head><body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="#home"><img alt="TASVIA Academy emblem" decoding="async" fetchpriority="high" width="52" height="52" src="/assets/favicon.svg"/><span><strong>TASVIA</strong><em>ACADEMY</em><small>Learn Today • Lead Tomorrow</small></span></a><nav aria-label="Primary navigation" class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="https://apk.tasviaacademy.com/index.html" class="staffNav" aria-label="Open TASVIA Staff Login">Staff Login</a></nav><a class="navcta" href="#enquiry">Enquire Now <span aria-hidden="true">→</span></a><div class="mobileNav"><button class="mobileNavToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavPanel"><span></span><span></span><span></span></button><nav id="mobileNavPanel" aria-label="Mobile navigation" class="mobileNavPanel" hidden><a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programmes</a><a href="#parent-portal">Parent Portal</a><a href="#contact">Contact</a><a href="/blog/">Blog</a><a href="https://apk.tasviaacademy.com/index.html">Staff Login</a></nav></div></div></header>
