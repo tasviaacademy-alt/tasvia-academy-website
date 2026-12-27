@@ -2329,6 +2329,39 @@ footer:before{content:"";position:absolute;right:-150px;top:-210px;width:420px;h
 .heroVisual .heroStudentFrame{transition:box-shadow .5s ease,transform .5s cubic-bezier(.16,1,.3,1)}
 @media(hover:hover){.heroVisual:hover .heroStudentFrame{transform:translateY(-4px);box-shadow:0 24px 48px rgba(10,33,71,.18)!important}}
 @media(prefers-reduced-motion:reduce){.heroCopy .admissionPill,.heroCopy h1,.heroCopy .heroSub,.heroCopy .heroLead,.heroCopy #heroFacultyExperience,.heroVisual .heroStudentFrame,#heroFacultyExperience>div:first-child{animation:none!important;transition:none!important}}
+
+/* FINAL HERO ALIGNMENT — balanced columns, compact whitespace, full image preserved */
+.hero{padding:0!important;overflow:hidden!important}
+.heroShell{width:min(1320px,calc(100% - 72px))!important;max-width:1320px!important;min-height:0!important;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr)!important;align-items:center!important;gap:clamp(30px,3.5vw,52px)!important;padding:clamp(34px,4vw,58px) 0!important;margin-inline:auto!important}
+.heroCopy{max-width:700px!important;width:100%!important;margin:0!important;padding:0!important;align-self:center!important;justify-content:center!important}
+.heroVisual{width:100%!important;max-width:none!important;min-height:0!important;height:auto!important;margin:0!important;padding:0!important;align-self:center!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.heroStudentFrame{width:100%!important;max-width:660px!important;aspect-ratio:1/1!important;height:auto!important;max-height:none!important;margin:0!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important}
+.heroStudentFrame .heroStudentImage{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;flex:0 1 auto!important;object-fit:contain!important;object-position:center center!important;transform:none!important}
+.heroCopy .admissionPill{margin-bottom:12px!important}
+.heroCopy h1{margin-bottom:0!important}
+.heroCopy .heroSub{margin-top:14px!important;margin-bottom:8px!important}
+.heroCopy .heroLead{margin-top:8px!important;margin-bottom:18px!important}
+#heroFacultyExperience{margin-top:16px!important;margin-bottom:18px!important}
+.heroMiniCards{margin-top:14px!important;margin-bottom:18px!important}
+.heroBtns{margin-top:8px!important}
+.heroTrust{margin-top:12px!important}
+@media(max-width:950px){
+ .heroShell{width:min(760px,calc(100% - 40px))!important;grid-template-columns:minmax(0,1fr)!important;gap:22px!important;padding:30px 0 26px!important}
+ .heroCopy{max-width:760px!important;padding:0 8px!important}
+ .heroVisual{max-width:680px!important;margin:0 auto!important}
+ .heroStudentFrame{max-width:100%!important;aspect-ratio:1.08/1!important}
+}
+@media(max-width:650px){
+ .heroShell{width:100%!important;gap:16px!important;padding:22px 0 20px!important}
+ .heroCopy{padding:0 18px!important}
+ .heroVisual{padding:0 18px!important}
+ .heroStudentFrame{aspect-ratio:1/1.04!important;border-radius:18px!important}
+ .heroCopy .admissionPill{margin-bottom:9px!important}
+ .heroCopy .heroSub{margin-top:12px!important}
+ .heroCopy .heroLead{margin-bottom:14px!important}
+ #heroFacultyExperience{margin-top:12px!important;margin-bottom:14px!important}
+ .heroMiniCards{margin-top:10px!important;margin-bottom:14px!important}
+}
 </style>
 
 
