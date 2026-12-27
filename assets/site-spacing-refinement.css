@@ -1,0 +1,12 @@
+/* TASVIA site-wide spacing refinement */
+:root{--tasvia-section-space:clamp(48px,5.2vw,68px);--tasvia-section-space-mobile:40px}
+main>section,body>section{padding-block:var(--tasvia-section-space)!important}
+section[id]:not(.hero){scroll-margin-top:92px}
+section[id]:not(.hero)+section[id]:not(.hero){padding-top:calc(var(--tasvia-section-space) - 8px)!important}
+h1,h2,h3{text-wrap:balance}
+h1{margin-block:0 .7em}h2{margin-block:0 .65em}h3{margin-block:0 .5em}
+p{margin-block:0 .8em;line-height:1.62}p:last-child{margin-bottom:0}
+ul,ol{margin-block:.65em}
+[class*="Grid"],[class*="grid"]{row-gap:clamp(14px,2vw,24px)}
+[class*="Card"],[class*="card"]{min-width:0}
+@media(max-width:768px){main>section,body>section{padding-block:var(--tasvia-section-space-mobile)!important}section[id]:not(.hero)+section[id]:not(.hero){padding-top:34px!important}p{line-height:1.58}}
