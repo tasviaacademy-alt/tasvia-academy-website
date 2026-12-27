@@ -2307,14 +2307,14 @@ footer:before{content:"";position:absolute;right:-150px;top:-210px;width:420px;h
 .heroCopy{width:100%;max-width:900px;margin:0 auto;}
 .heroVisual{display:none!important;}
 
-/* TASVIA student ambassadors hero — show the complete students without cropping */
-.heroShell{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center!important;gap:clamp(28px,4vw,56px)!important;min-height:0!important;padding-block:48px!important;}
+/* TASVIA hero image — reduce unused canvas space while preserving full student subjects */
+.heroShell{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center!important;gap:clamp(28px,4vw,56px)!important;min-height:0!important;padding-block:40px!important;}
 .heroCopy{width:100%;max-width:680px;margin:0!important;padding-block:0!important;}
 .heroVisual{display:block!important;position:relative!important;min-height:0!important;height:auto!important;padding:0!important;align-self:center!important;}
-.heroStudentFrame{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:1/1!important;overflow:hidden!important;border:0!important;border-radius:26px!important;background:linear-gradient(145deg,#edf4fb,#dce8f4)!important;box-shadow:0 18px 42px rgba(10,33,71,.14)!important;display:flex!important;align-items:center!important;justify-content:center!important;}
-.heroStudentFrame .heroStudentImage{position:relative!important;inset:auto!important;display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center center!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
-@media(max-width:950px){.heroShell{grid-template-columns:1fr!important;gap:24px!important;padding-block:34px!important;}.heroCopy{max-width:760px;margin:0 auto!important;}.heroVisual{width:100%!important;max-width:760px!important;min-height:0!important;padding:0!important;margin:0 auto!important;}.heroStudentFrame{max-width:100%!important;margin:0 auto!important;aspect-ratio:1.12/1!important;}}
-@media(max-width:650px){.heroShell{padding-block:24px!important;gap:18px!important;}.heroCopy{padding:0 16px!important;}.heroStudentFrame{aspect-ratio:1/1.08!important;border-radius:18px!important;}}
+.heroStudentFrame{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:1.08/1!important;overflow:hidden!important;border:0!important;border-radius:26px!important;background:linear-gradient(145deg,#edf4fb,#dce8f4)!important;box-shadow:0 18px 42px rgba(10,33,71,.14)!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+.heroStudentFrame .heroStudentImage{position:relative!important;inset:auto!important;display:block!important;width:110%!important;height:110%!important;max-width:none!important;max-height:none!important;flex:0 0 110%!important;object-fit:contain!important;object-position:center center!important;transform:scale(1.04)!important;transform-origin:center center!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
+@media(max-width:950px){.heroShell{grid-template-columns:1fr!important;gap:22px!important;padding-block:30px!important;}.heroCopy{max-width:760px;margin:0 auto!important;}.heroVisual{width:100%!important;max-width:760px!important;min-height:0!important;padding:0!important;margin:0 auto!important;}.heroStudentFrame{max-width:100%!important;margin:0 auto!important;aspect-ratio:1.12/1!important;}}
+@media(max-width:650px){.heroShell{padding-block:22px!important;gap:16px!important;}.heroCopy{padding:0 16px!important;}.heroStudentFrame{aspect-ratio:1/1.05!important;border-radius:18px!important;}.heroStudentFrame .heroStudentImage{width:108%!important;height:108%!important;flex-basis:108%!important;transform:scale(1.02)!important;}}
 </style>
 
 
